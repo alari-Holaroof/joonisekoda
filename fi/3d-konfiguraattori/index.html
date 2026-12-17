@@ -590,6 +590,10 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .nd-grid .naidis h3{font-size:21px;color:var(--dark-text)}
 .nd-grid .naidis-sisu{padding:18px 20px 20px}
 .tk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tk-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tk-ala{margin:56px 0 20px;max-width:760px}
+.tk-ala-pealkiri{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:8px 0 6px;color:var(--dark-text)}
+.tk-ala-tekst{font-size:15px;color:var(--dark-muted);margin:0}
 .tk{background:#fff;border:1px solid #e0e7ee;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .tk-meedia{position:relative;aspect-ratio:16/9;background:#f4f4f2;overflow:hidden}
 .tk-meedia img,.tk-meedia video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -601,8 +605,10 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk-silt{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566779;background:#eef2f5;padding:5px 9px;border-radius:7px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
+.tk-link{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600;color:var(--acc)}
+.tk-link:hover{text-decoration:underline}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.tk-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
 /* ===== v2 layout (03.11.2026) ===== */
 .hero .hero-loosung{font-size:clamp(38px,4.3vw,60px);line-height:1.02;margin:18px 0 20px}
@@ -664,7 +670,7 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
       --dark-text:#1d1c1a;--dark-muted:#6d6961;--muted:#6d6961;--text:#1d1c1a;--mark:#6d6961;--mark-bg:#efebe4;--tv:#1d1c1a;
       --cta-bg:#efebe4;--cta-text:#1d1c1a;--cta-muted:#5c5850;--shadow:0 12px 40px rgba(29,28,26,.08);--lime:#2f5c4c;--acc:#2f5c4c;--acc-2:#3f7462;--acc-rgb:47,92,76;--radius:14px}
 body{background:var(--bg);color:var(--dark-text)}
-h1,h2,h3,.hero-loosung,.section-title,.cta h2,.show-copy h3,.naidis h3,.tk h3,.project-info h3,.teenus-grupp h3,.protsess h3,.kaart3d h3,.kaart-vid h3{font-family:"Fraunces",serif;font-weight:500;letter-spacing:-.02em}
+h1,h2,h3,.hero-loosung,.section-title,.cta h2,.show-copy h3,.naidis h3,.tk h3,.tk-ala-pealkiri,.project-info h3,.teenus-grupp h3,.protsess h3,.kaart3d h3,.kaart-vid h3{font-family:"Fraunces",serif;font-weight:500;letter-spacing:-.02em}
 .hero .hero-loosung,.hero .hero-loosung span{font-family:"Fraunces",serif;font-weight:500;letter-spacing:-.02em}
 .hero .hero-loosung{font-size:clamp(40px,4.6vw,66px);line-height:1}
 .hero .hero-loosung span{font-size:.6em;line-height:1.1;}
@@ -794,6 +800,38 @@ footer{background:#1d1c1a;color:#ecebe6}
 .reel-kate{background:linear-gradient(90deg,rgba(29,28,26,.82) 0%,rgba(29,28,26,.5) 34%,rgba(29,28,26,0) 62%)}
 /* phone: 4 language buttons + logo need the header width; the hero's primary button is on the first screen */
 @media(max-width:560px){.header-cta{display:none}}
+
+/* päise menüü + teenuste rippmenüü + telefoni menüü (17.12.2026) */
+nav .rip{position:relative}
+.rip-nupp{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;font:inherit;font-size:14px;font-weight:600;color:#4a4740;cursor:pointer;transition:.2s}
+.rip-nupp:hover,.rip.auki .rip-nupp{color:var(--text)}
+.rip-nupp i{width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.rip.auki .rip-nupp i{transform:translateY(1px) rotate(-135deg)}
+nav .rip-sisu{display:none;position:absolute;top:calc(100% + 14px);left:-18px;min-width:260px;flex-direction:column;gap:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 18px 40px rgba(29,28,26,.12);z-index:120}
+nav .rip-sisu:before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.rip.auki .rip-sisu{display:flex}
+@media(hover:hover) and (min-width:1021px){.rip:hover .rip-sisu{display:flex}}
+nav .rip-sisu a{display:block;padding:9px 12px;border-radius:8px;white-space:nowrap}
+nav .rip-sisu a:hover,nav .rip-sisu a:focus-visible{background:var(--bg2);color:var(--text)}
+nav .rip-koik{border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+nav a:focus-visible,.rip-nupp:focus-visible,.menuu-nupp:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.menuu-nupp{display:none;flex:0 0 auto;width:40px;height:40px;border:1px solid var(--line);border-radius:9px;background:var(--card);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0}
+.menuu-nupp i{display:block;width:18px;height:2px;border-radius:2px;background:var(--text);transition:.2s}
+header.menuu-auki .menuu-nupp i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+header.menuu-auki .menuu-nupp i:nth-child(2){opacity:0}
+header.menuu-auki .menuu-nupp i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:1020px){
+  .menuu-nupp{display:flex}
+  header.menuu-auki{background:var(--bg);border-bottom:1px solid var(--line)}
+  header.menuu-auki nav{display:block;position:absolute;top:72px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(29,28,26,.08);max-height:calc(100vh - 72px);overflow-y:auto;padding:8px 16px 18px}
+  header.menuu-auki nav > ul{flex-direction:column;gap:0;width:min(100%,640px);margin:0 auto}
+  header.menuu-auki nav > ul > li > a,header.menuu-auki .rip-nupp{display:flex;width:100%;padding:13px 4px;font-size:16px;border-bottom:1px solid var(--line)}
+  header.menuu-auki .rip-nupp{justify-content:space-between}
+  header.menuu-auki nav .rip-sisu{position:static;box-shadow:none;border:0;background:none;min-width:0;padding:4px 0 8px 12px}
+  header.menuu-auki nav .rip-sisu:before{display:none}
+  header.menuu-auki nav .rip-sisu a{white-space:normal;font-size:15px}
+}
+@media(max-width:380px){.menuu-nupp{width:36px;height:36px}}
 /* long Finnish/Latvian/Estonian compounds in the stat boxes must not push the page wider */
 .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
 .stat span{overflow-wrap:break-word;hyphens:auto}
@@ -839,7 +877,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-saad h3{font-size:17px;margin-bottom:6px}
 .al-saad h3 a:hover{color:var(--acc)}
 .al-saad p{font-size:14.5px;color:var(--dark-muted)}
-.al-sammud{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.al-sammud{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
 .al-sammud div{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:22px}
 .al-sammud b{display:block;font-family:"Inter",sans-serif;color:var(--acc);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
 .al-sammud p{color:var(--muted);font-size:14.5px}
@@ -848,6 +886,15 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-naited .project-media video.al-video.mangib{opacity:1}
 .al-naited .project-info a{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--acc)}
 .al-blokk{margin-top:56px}
+.al-lisa p{max-width:780px;color:#4a4740;font-size:16.5px;line-height:1.65;margin-bottom:14px}
+.al-lisa p a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+.al-tabel{overflow-x:auto;margin:20px 0 22px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.al-tabel table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:540px}
+.al-tabel th,.al-tabel td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.al-tabel tbody tr:last-child th,.al-tabel tbody tr:last-child td{border-bottom:0}
+.al-tabel thead th{font-weight:600;background:var(--bg2)}
+.al-tabel tbody th{font-weight:600;color:var(--text);width:24%}
+.al-tabel td{color:var(--dark-muted)}
 .al-blokk > h2{font-size:clamp(26px,3vw,36px);margin-bottom:20px}
 @media(max-width:900px){.al-saad,.al-sammud{grid-template-columns:1fr}.al-hero{padding:118px 0 54px}}
 </style>
@@ -856,7 +903,8 @@ footer{background:#1d1c1a;color:#ecebe6}
 <header id="header">
   <div class="container header-inner">
     <a class="logo" href="/fi/"><span class="logo-mark"></span><span class="logo-tekst">Joonisekoda</span></a>
-    <nav><ul><li><a href="/fi/#demod">Demot</a></li><li><a href="/fi/3d-konfiguraattori/">Konfiguraattori &amp; AR</a></li><li><a href="/fi/#teenused">Palvelut</a></li><li><a href="/fi/#tehtud">Työt</a></li><li><a href="/fi/#kkk">UKK</a></li></ul></nav>
+    <nav id="paamenuu" aria-label="Päävalikko"><ul><li><a href="/fi/#demod">Demot</a></li><li><a href="/fi/3d-konfiguraattori/">Konfiguraattori &amp; AR</a></li><li class="rip"><button type="button" class="rip-nupp" aria-expanded="false" aria-controls="rip-teenused"><span>Palvelut</span><i aria-hidden="true"></i></button>
+      <ul class="rip-sisu" id="rip-teenused"><li><a href="/fi/3d-konfiguraattori/" aria-current="page">3D-tuotekonfiguraattori</a></li><li><a href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR)</a></li><li><a href="/fi/3d-showroom/">Unreal 3D -showroom</a></li><li><a href="/fi/3d-mallinnus/">3D-mallinnus</a></li><li><a href="/fi/pelit/">Pelit ja koulutuspelit</a></li><li><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat</a></li><li><a href="/fi/asennusohjeet/">Asennusohjeet</a></li><li class="rip-koik"><a href="/fi/#teenused">Kaikki palvelut →</a></li></ul></li><li><a href="/fi/#tehtud">Työt</a></li><li><a href="/fi/#kkk">UKK</a></li></ul></nav>
     <div class="header-right">
       <div class="lang" role="group" aria-label="Language / Keel">
         <a class="lang-nupp" href="/3d-configurator/" hreflang="en" lang="en">EN</a>
@@ -865,6 +913,7 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a class="lang-nupp" href="/lv/3d-konfigurators/" hreflang="lv" lang="lv">LV</a>
       </div>
       <a class="header-cta" href="/fi/#kontakt">Ottakaa yhteyttä →</a>
+      <button type="button" class="menuu-nupp" aria-expanded="false" aria-controls="paamenuu" aria-label="Valikko"><i></i><i></i><i></i></button>
     </div>
   </div>
 </header>
@@ -879,7 +928,7 @@ footer{background:#1d1c1a;color:#ecebe6}
       <a class="btn btn-primary" href="/fi/#kontakt">Kertokaa tuotteestanne →</a>
       <a class="btn btn-ghost" href="#naited">Katso esimerkit ↓</a>
     </div>
-    <div class="al-teenused"><a href="/fi/3d-konfiguraattori/" aria-current="page">3D-tuotekonfiguraattori</a><a href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR)</a><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat</a><a href="/fi/asennusohjeet/">Asennusohjeet</a></div>
+    <div class="al-teenused"><a href="/fi/3d-konfiguraattori/" aria-current="page">3D-tuotekonfiguraattori</a><a href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR)</a><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat</a><a href="/fi/asennusohjeet/">Asennusohjeet</a><a href="/fi/3d-showroom/">Unreal 3D -showroom</a><a href="/fi/3d-mallinnus/">3D-mallinnus</a><a href="/fi/pelit/">Pelit ja koulutuspelit</a></div>
   </div>
 </section>
 
@@ -891,6 +940,8 @@ footer{background:#1d1c1a;color:#ecebe6}
       <h2>Mitä saatte</h2>
       <div class="al-saad"><div><h3>Oikeaa 3D:tä, ei valokuvia</h3><p>Seinät, katot, lauteet, kankaat, kuomut — jokainen vaihtoehto on mallin osa, joka ilmestyy, siirtyy tai vaihtaa väriä.</p></div><div><h3>Hinta ja mitat reaaliajassa</h3><p>Hinta, koko ja tekniset tiedot päivittyvät jokaisen valinnan myötä, joten ostaja tietää, missä mennään.</p></div><div><h3>Tarjouspyynnöt tarkalla kokoonpanolla</h3><p>Yhteenveto valinnoista tulee teille sähköpostilla, lomakkeeseenne tai CRM:äänne. Verkkokauppaintegraatio (esimerkiksi WooCommerce) voi lukea ajantasaiset hinnat ja lisätä tuotteen ostoskoriin.</p></div><div><h3>AR samasta kokoonpanosta</h3><p>Puhelimessa ostaja avaa juuri rakentamansa tuotteen omalle pihalleen tai huoneeseensa mittakaavassa 1:1.</p></div><div><h3>Millä tahansa verkkosivustolla</h3><p>WordPress, Shopify, Wix tai oma sivustonne — yksi upotusrivi tai sivu omassa osoitteessaan.</p></div><div><h3>Useita kieliä</h3><p>Käyttöliittymä toimii käännöstaulukon pohjalta, joten uusi kieli ei tarkoita uutta toteutusta.</p></div></div>
     </div>
+
+
 
     <div class="al-blokk">
       <h2>Miten se toimii</h2>
@@ -921,8 +972,12 @@ footer{background:#1d1c1a;color:#ecebe6}
           <div class="project-info"><small>Demo</small><h3>Katamaraani</h3><p>4 moottorivaihtoehtoa, 5 rungon väriä, bimini, T-top tai hardtop, ohjaamonäkymä ja tekniset tiedot reaaliajassa.</p><a href="https://3d.joonisekoda.ee/kaater/?keel=en" target="_blank" rel="noopener">Avaa demo →</a></div>
         </article>
         <article class="project">
-          <div class="project-media"><img src="/pildid/toos/toos-riiul.webp" alt="Konfiguraattori työn alla: hyllyjärjestelmät" loading="lazy" decoding="async"><video class="al-video" data-src="/video/toos/toos-riiul-960.mp4" muted loop playsinline preload="none"></video></div>
-          <div class="project-info"><small>Asiakasprojekti</small><h3>Hyllyjärjestelmät</h3><p>Hyllyjärjestelmien valmistaja — ostaja valitsee koon, puupinnan ja ovet, ja hylly rakentuu 3D:nä heti uudelleen. Samaa hyllyä voi katsoa AR:llä omassa huoneessa.</p></div>
+          <div class="project-media"><img src="/pildid/toos/toos-mobel.webp" alt="Huonekalukonfiguraattori kahdeksalla tuotesarjalla: musta hylly huoneessa, sarjan, koon ja sävyn valinta" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>Asiakasprojekti</small><h3>Huonekalukonfiguraattori useilla tuotesarjoilla</h3><p>Hyllyjen ja säilytyskalusteiden valmistaja — kahdeksan tuotesarjaa yhdessä konfiguraattorissa. Ostaja valitsee sarjan, koon, ovet ja sävyn, näkee hinnan heti, katsoo kalustetta AR:ssä omassa huoneessaan ja lisää sen verkkokaupan ostoskoriin.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-media"><img src="/pildid/toos/toos-moodulmaja.webp" alt="Moduulitalo 3D-katselimessa ylhäältä, katto poistettu: huoneet, kalusteet ja valaistus" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>3D-katselin + AR</small><h3>Moduulitalo — leikkausnäkymä</h3><p>Katto nousee pois ja koko pohjaratkaisu näkyy ylhäältä: huoneet, kalusteet ja valaistus. Ostaja vaihtaa julkisivun ja katon sävyä, kävelee sisällä ja sijoittaa talon AR:ssä 1:1 omalle tontilleen.</p></div>
         </article>
         <article class="project">
           <div class="project-media"><img src="/pildid/toos/toos-palkmaja.webp" alt="Konfiguraattori työn alla: hirsiset piharakennukset" loading="lazy" decoding="async"><video class="al-video" data-src="/video/toos/toos-palkmaja-960.mp4" muted loop playsinline preload="none"></video></div>
@@ -963,7 +1018,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 
     <div class="al-blokk">
       <h2>Muut palvelut</h2>
-      <div class="al-saad"><div><h3><a href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR) →</a></h3><p>Selain-AR valmistajille: ostaja sijoittaa tuotteenne täysikokoisena omalle pihalleen tai huoneeseensa suoraan tuotesivulta. Sovellusta ei tarvita.</p></div><div><h3><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat →</a></h3><p>Tuotantopiirustukset, osaluettelot (BOM), sahauslistat ja sahalinjaluettelot puutuotteille yhdestä 3D-mallista. Jokaisella osalla oma merkintä.</p></div><div><h3><a href="/fi/asennusohjeet/">Asennusohjeet →</a></h3><p>Vaiheittaiset asennus- ja kokoamisohjeet 3D-mallistanne: osat, sijainnit, liitokset, kiinnikkeet ja turva-alueen kaavio.</p></div></div>
+      <div class="al-saad"><div><h3><a href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR) →</a></h3><p>Selain-AR valmistajille: ostaja sijoittaa tuotteenne täysikokoisena omalle pihalleen tai huoneeseensa suoraan tuotesivulta. Sovellusta ei tarvita.</p></div><div><h3><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat →</a></h3><p>Tuotantopiirustukset, osaluettelot (BOM), sahauslistat ja sahalinjaluettelot puutuotteille yhdestä 3D-mallista. Jokaisella osalla oma merkintä.</p></div><div><h3><a href="/fi/asennusohjeet/">Asennusohjeet →</a></h3><p>Vaiheittaiset asennus- ja kokoamisohjeet 3D-mallistanne: osat, sijainnit, liitokset, kiinnikkeet ja turva-alueen kaavio.</p></div><div><h3><a href="/fi/3d-showroom/">Unreal 3D -showroom →</a></h3><p>Unreal Enginellä rakennettu reaaliaikainen 3D-showroom selaimeen ja puhelimeen: ostaja kävelee alueella, vertailee taloja ja pyytää tarjouksen.</p></div><div><h3><a href="/fi/3d-mallinnus/">3D-mallinnus →</a></h3><p>Verkkovalmiit 3D-tuotemallit valokuvista, piirustuksista, CAD:stä tai skannauksista: puhdas geometria, oikeat materiaalit, GLB, USDZ ja FBX.</p></div><div><h3><a href="/fi/pelit/">Pelit ja koulutuspelit →</a></h3><p>Koulutus- ja myyntipelit yrityksille Unreal Enginellä ja selaimeen: asennuskoulutus, simulaatio ja todellinen fysiikka tietokoneella ja verkossa.</p></div></div>
     </div>
   </div>
 </section>
@@ -998,6 +1053,9 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR)</a>
         <a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat</a>
         <a href="/fi/asennusohjeet/">Asennusohjeet</a>
+        <a href="/fi/3d-showroom/">Unreal 3D -showroom</a>
+        <a href="/fi/3d-mallinnus/">3D-mallinnus</a>
+        <a href="/fi/pelit/">Pelit ja koulutuspelit</a>
       </div>
       <div class="footer-col">
         <h4>Yhteystiedot</h4>
@@ -1012,6 +1070,25 @@ footer{background:#1d1c1a;color:#ecebe6}
 <script>
   var h = document.getElementById('header');
   addEventListener('scroll', function(){ h.classList.toggle('scrolled', scrollY > 20); }, { passive: true });
+(function(){ /* päise menüü: teenuste rippmenüü + telefoni menüü (17.12.2026) */
+  var h = document.getElementById('header'); if (!h) return;
+  var mb = h.querySelector('.menuu-nupp'), rip = h.querySelector('.rip'), rb = rip && rip.querySelector('.rip-nupp');
+  function ripKinni(){ if (rip) { rip.classList.remove('auki'); rb.setAttribute('aria-expanded', 'false'); } }
+  function menuuKinni(){ if (mb) { h.classList.remove('menuu-auki'); mb.setAttribute('aria-expanded', 'false'); } }
+  if (rb) {
+    rb.addEventListener('click', function(){ var a = !rip.classList.contains('auki'); rip.classList.toggle('auki', a); rb.setAttribute('aria-expanded', String(a)); });
+    rip.addEventListener('focusout', function(e){ if (!h.classList.contains('menuu-auki') && !rip.contains(e.relatedTarget)) ripKinni(); });
+    document.addEventListener('click', function(e){ if (!rip.contains(e.target) && !h.classList.contains('menuu-auki')) ripKinni(); });
+  }
+  if (mb) mb.addEventListener('click', function(){ var a = !h.classList.contains('menuu-auki'); h.classList.toggle('menuu-auki', a); mb.setAttribute('aria-expanded', String(a)); });
+  h.querySelectorAll('nav a').forEach(function(a){ a.addEventListener('click', function(){ ripKinni(); menuuKinni(); }); });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Escape') return;
+    if (rip && rip.classList.contains('auki')) { ripKinni(); rb.focus(); }
+    else if (h.classList.contains('menuu-auki')) { menuuKinni(); mb.focus(); }
+  });
+  addEventListener('resize', function(){ if (innerWidth > 1020) menuuKinni(); }, { passive: true });
+})();
   (function(){
     if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
