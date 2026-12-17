@@ -22,9 +22,9 @@
 <meta property="og:locale" content="et_EE">
 <meta property="og:title" content="Tootmisjoonised ja lõikelehed 3D-mudelist | Joonisekoda">
 <meta property="og:description" content="Tootmisjoonised, detailide loend (BOM), lõikelehed ja saeliini nimekirjad puittoodetele ühest 3D-mudelist. Iga detail oma tähisega.">
-<meta property="og:image" content="https://joonisekoda.ee/pildid/tootmisjoonis.jpg">
+<meta property="og:image" content="https://joonisekoda.ee/pildid/joonis-profiil.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://joonisekoda.ee/et/tootmisjoonised/#teenus","name":"Tootmisjoonised ja lõikelehed","serviceType":"Tootmisjoonised ja lõikelehed","description":"Tootmisjoonised, detailide loend (BOM), lõikelehed ja saeliini nimekirjad puittoodetele ühest 3D-mudelist. Iga detail oma tähisega.","url":"https://joonisekoda.ee/et/tootmisjoonised/","inLanguage":"et","provider":{"@id":"https://joonisekoda.ee/#joonisekoda"},"areaServed":[{"@type":"Place","name":"Europe"}],"image":"https://joonisekoda.ee/pildid/tootmisjoonis.jpg"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","@id":"https://joonisekoda.ee/et/tootmisjoonised/#teenus","name":"Tootmisjoonised ja lõikelehed","serviceType":"Tootmisjoonised ja lõikelehed","description":"Tootmisjoonised, detailide loend (BOM), lõikelehed ja saeliini nimekirjad puittoodetele ühest 3D-mudelist. Iga detail oma tähisega.","url":"https://joonisekoda.ee/et/tootmisjoonised/","inLanguage":"et","provider":{"@id":"https://joonisekoda.ee/#joonisekoda"},"areaServed":[{"@type":"Place","name":"Europe"}],"image":"https://joonisekoda.ee/pildid/joonis-profiil.jpg"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Avaleht","item":"https://joonisekoda.ee/et/"},{"@type":"ListItem","position":2,"name":"Teenused","item":"https://joonisekoda.ee/et/#teenused"},{"@type":"ListItem","position":3,"name":"Tootmisjoonised ja lõikelehed","item":"https://joonisekoda.ee/et/tootmisjoonised/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mida alustamiseks vaja on?","acceptedAnswer":{"@type":"Answer","text":"Parim on olemasolev 3D-mudel — SketchUp, FBX, STEP, IFC, Revit või muu. Sobivad ka vanad tootmisjoonised või põhimõõtudega visand."}},{"@type":"Question","name":"Mis formaadis joonised tulevad?","acceptedAnswer":{"@type":"Answer","text":"PDF printimiseks ja jagamiseks; soovi korral ka DWG/DXF või formaat, mida sinu töökoda kasutab."}},{"@type":"Question","name":"Kas saate meie olemasolevad joonised üle vaadata?","acceptedAnswer":{"@type":"Answer","text":"Jah — dokumentatsiooni audit otsib olemasolevatest projektidest vastuolusid ning viib need ühtsesse tootmisloogikasse ja numeratsiooni."}},{"@type":"Question","name":"Kas sama mudelit saab kasutada konfiguraatoris?","acceptedAnswer":{"@type":"Answer","text":"Jah. Selles ongi ühe mudeli mõte: joonised, juhendid, konfiguraator, AR ja animatsioon tulevad kõik sealt."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -590,6 +590,10 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .nd-grid .naidis h3{font-size:21px;color:var(--dark-text)}
 .nd-grid .naidis-sisu{padding:18px 20px 20px}
 .tk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.tk-grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tk-ala{margin:56px 0 20px;max-width:760px}
+.tk-ala-pealkiri{font-size:clamp(24px,3vw,32px);line-height:1.15;margin:8px 0 6px;color:var(--dark-text)}
+.tk-ala-tekst{font-size:15px;color:var(--dark-muted);margin:0}
 .tk{background:#fff;border:1px solid #e0e7ee;border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .tk-meedia{position:relative;aspect-ratio:16/9;background:#f4f4f2;overflow:hidden}
 .tk-meedia img,.tk-meedia video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -602,7 +606,7 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:640px){.tk-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
 /* ===== v2 layout (03.11.2026) ===== */
 .hero .hero-loosung{font-size:clamp(38px,4.3vw,60px);line-height:1.02;margin:18px 0 20px}
@@ -664,7 +668,7 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
       --dark-text:#1d1c1a;--dark-muted:#6d6961;--muted:#6d6961;--text:#1d1c1a;--mark:#6d6961;--mark-bg:#efebe4;--tv:#1d1c1a;
       --cta-bg:#efebe4;--cta-text:#1d1c1a;--cta-muted:#5c5850;--shadow:0 12px 40px rgba(29,28,26,.08);--lime:#2f5c4c;--acc:#2f5c4c;--acc-2:#3f7462;--acc-rgb:47,92,76;--radius:14px}
 body{background:var(--bg);color:var(--dark-text)}
-h1,h2,h3,.hero-loosung,.section-title,.cta h2,.show-copy h3,.naidis h3,.tk h3,.project-info h3,.teenus-grupp h3,.protsess h3,.kaart3d h3,.kaart-vid h3{font-family:"Fraunces",serif;font-weight:500;letter-spacing:-.02em}
+h1,h2,h3,.hero-loosung,.section-title,.cta h2,.show-copy h3,.naidis h3,.tk h3,.tk-ala-pealkiri,.project-info h3,.teenus-grupp h3,.protsess h3,.kaart3d h3,.kaart-vid h3{font-family:"Fraunces",serif;font-weight:500;letter-spacing:-.02em}
 .hero .hero-loosung,.hero .hero-loosung span{font-family:"Fraunces",serif;font-weight:500;letter-spacing:-.02em}
 .hero .hero-loosung{font-size:clamp(40px,4.6vw,66px);line-height:1}
 .hero .hero-loosung span{font-size:.6em;line-height:1.1;}
@@ -901,20 +905,20 @@ footer{background:#1d1c1a;color:#ecebe6}
       <h2>Näidistööd</h2>
       <div class="portfolio al-naited">
         <article class="project">
-          <div class="project-media"><img src="/pildid/tootmisjoonis.jpg" alt="Puittoote tootmisjoonis" loading="lazy" decoding="async"></div>
-          <div class="project-info"><small>Joonis</small><h3>Tootmisjoonis</h3><p>Vaated, mõõdud ja detailide tähised ühel lehel.</p></div>
+          <div class="project-media"><img src="/pildid/joonis-profiil.jpg" alt="Tootmisjoonis — plekiprofiili lõige mõõtude ja valtsi detailiga" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>Tootmisjoonis</small><h3>Plekiprofiil</h3><p>Lõige mõõtudega, valtsi detail 4:1, materjal ja pikkus — üks leht profiili kohta.</p></div>
         </article>
         <article class="project">
-          <div class="project-media"><img src="/pildid/joonis-pos25.jpg" alt="Tootmisjoonis — koosted pos 25 ja 26" loading="lazy" decoding="async"></div>
-          <div class="project-info"><small>Koosteleht</small><h3>Eelkoosted</h3><p>20 eelkoostet, iga tükk oma tähisega.</p></div>
+          <div class="project-media"><img src="/pildid/render-profiil.jpg" alt="Sama plekiprofiili render punases toonis" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>Tooterender</small><h3>Sama profiil värvis</h3><p>Render tuleb samast mudelist mis joonis — iga värvitoon ilma fotosessioonita.</p></div>
         </article>
         <article class="project">
-          <div class="project-media"><img src="/pildid/bom.jpg" alt="Detailide loend — positsioonid 1 kuni 26" loading="lazy" decoding="async"></div>
-          <div class="project-info"><small>Detailide loend</small><h3>Kõik 42 positsiooni</h3><p>Iga detail mõõtude, koguse ja pildiga.</p></div>
+          <div class="project-media"><img src="/pildid/joonis-profiil-2.jpg" alt="Tootmisjoonis — harjapleki lõige mõõtudega" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>Tootmisjoonis</small><h3>Harjaplekk</h3><p>Trükitud nurgad ja pikkused on geomeetriaga kontrollitud, nii et leht vastab mudelile.</p></div>
         </article>
         <article class="project">
-          <div class="project-media"><img src="/pildid/loikeleht.jpg" alt="Lõikeleht — lahtised detailid" loading="lazy" decoding="async"></div>
-          <div class="project-info"><small>Lõikeleht</small><h3>Saeliini nimekiri</h3><p>Lõikemõõdud ristlõigete kaupa, nurgad ja väljalõiked eraldi.</p></div>
+          <div class="project-media"><img src="/pildid/render-profiil-2.jpg" alt="Harjapleki render rohelises toonis" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>Tooterender</small><h3>Harjaplekk rohelisena</h3><p>Üks mudel, kogu värvivalik e-poe jaoks.</p></div>
         </article>
       </div>
     </div>
