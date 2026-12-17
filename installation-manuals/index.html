@@ -605,6 +605,8 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk-silt{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566779;background:#eef2f5;padding:5px 9px;border-radius:7px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
+.tk-link{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600;color:var(--acc)}
+.tk-link:hover{text-decoration:underline}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
@@ -843,7 +845,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-saad h3{font-size:17px;margin-bottom:6px}
 .al-saad h3 a:hover{color:var(--acc)}
 .al-saad p{font-size:14.5px;color:var(--dark-muted)}
-.al-sammud{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.al-sammud{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
 .al-sammud div{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:22px}
 .al-sammud b{display:block;font-family:"Inter",sans-serif;color:var(--acc);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
 .al-sammud p{color:var(--muted);font-size:14.5px}
@@ -852,6 +854,15 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-naited .project-media video.al-video.mangib{opacity:1}
 .al-naited .project-info a{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--acc)}
 .al-blokk{margin-top:56px}
+.al-lisa p{max-width:780px;color:#4a4740;font-size:16.5px;line-height:1.65;margin-bottom:14px}
+.al-lisa p a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+.al-tabel{overflow-x:auto;margin:20px 0 22px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.al-tabel table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:540px}
+.al-tabel th,.al-tabel td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.al-tabel tbody tr:last-child th,.al-tabel tbody tr:last-child td{border-bottom:0}
+.al-tabel thead th{font-weight:600;background:var(--bg2)}
+.al-tabel tbody th{font-weight:600;color:var(--text);width:24%}
+.al-tabel td{color:var(--dark-muted)}
 .al-blokk > h2{font-size:clamp(26px,3vw,36px);margin-bottom:20px}
 @media(max-width:900px){.al-saad,.al-sammud{grid-template-columns:1fr}.al-hero{padding:118px 0 54px}}
 </style>
@@ -883,7 +894,7 @@ footer{background:#1d1c1a;color:#ecebe6}
       <a class="btn btn-primary" href="/#kontakt">Tell us about your product →</a>
       <a class="btn btn-ghost" href="#naited">See examples ↓</a>
     </div>
-    <div class="al-teenused"><a href="/3d-configurator/">3D product configurator</a><a href="/augmented-reality/">Augmented reality (AR)</a><a href="/production-drawings/">Production drawings and cutting lists</a><a href="/installation-manuals/" aria-current="page">Installation manuals</a></div>
+    <div class="al-teenused"><a href="/3d-configurator/">3D product configurator</a><a href="/augmented-reality/">Augmented reality (AR)</a><a href="/production-drawings/">Production drawings and cutting lists</a><a href="/installation-manuals/" aria-current="page">Installation manuals</a><a href="/3d-showroom/">Unreal 3D showroom</a><a href="/3d-modelling/">3D modelling</a><a href="/games/">Games and training games</a></div>
   </div>
 </section>
 
@@ -895,6 +906,8 @@ footer{background:#1d1c1a;color:#ecebe6}
       <h2>What you get</h2>
       <div class="al-saad"><div><h3>Step-by-step pages</h3><p>Every step with its own parts and fasteners, shown from the angle the installer needs.</p></div><div><h3>Parts with numbers</h3><p>The same numbering as on the production drawings and the parts list.</p></div><div><h3>Connections and fasteners</h3><p>Which screw, bolt or bracket goes where — shown, not described.</p></div><div><h3>Safety zone plan</h3><p>The clear area around the product as a plan at the end of the manual, for playground equipment and similar products.</p></div><div><h3>Animation and a training game on request</h3><p>From the same model: an assembly animation for the product page, or a training game for installers.</p></div></div>
     </div>
+
+
 
     <div class="al-blokk">
       <h2>How it works</h2>
@@ -939,7 +952,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 
     <div class="al-blokk">
       <h2>Other services</h2>
-      <div class="al-saad"><div><h3><a href="/3d-configurator/">3D product configurator →</a></h3><p>A browser-based 3D configurator where the buyer builds your product: models, sizes, materials and extras, live price and AR. No app. Built in Estonia.</p></div><div><h3><a href="/augmented-reality/">Augmented reality (AR) →</a></h3><p>Web augmented reality for manufacturers: the buyer places your product in their own yard or room at full size, straight from the product page. No app needed.</p></div><div><h3><a href="/production-drawings/">Production drawings and cutting lists →</a></h3><p>Production drawings, parts lists (BOM), cutting lists and saw-line lists for timber products, drawn from one 3D model. Every part with its own mark.</p></div></div>
+      <div class="al-saad"><div><h3><a href="/3d-configurator/">3D product configurator →</a></h3><p>A browser-based 3D configurator where the buyer builds your product: models, sizes, materials and extras, live price and AR. No app. Built in Estonia.</p></div><div><h3><a href="/augmented-reality/">Augmented reality (AR) →</a></h3><p>Web augmented reality for manufacturers: the buyer places your product in their own yard or room at full size, straight from the product page. No app needed.</p></div><div><h3><a href="/production-drawings/">Production drawings and cutting lists →</a></h3><p>Production drawings, parts lists (BOM), cutting lists and saw-line lists for timber products, drawn from one 3D model. Every part with its own mark.</p></div><div><h3><a href="/3d-showroom/">Unreal 3D showroom →</a></h3><p>A real-time 3D showroom built in Unreal Engine and streamed to any browser or phone: buyers walk the plot, compare houses and variants, ask for a quote.</p></div><div><h3><a href="/3d-modelling/">3D modelling →</a></h3><p>Web-ready 3D product models from photos, drawings, CAD or scans: clean geometry, real materials, GLB, USDZ and FBX for configurators, AR and renders.</p></div><div><h3><a href="/games/">Games and training games →</a></h3><p>Training and sales games for companies, built in Unreal Engine and for the browser: installation training, simulation and real physics on PC and web.</p></div></div>
     </div>
   </div>
 </section>
@@ -974,6 +987,9 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a href="/augmented-reality/">Augmented reality (AR)</a>
         <a href="/production-drawings/">Production drawings and cutting lists</a>
         <a href="/installation-manuals/">Installation manuals</a>
+        <a href="/3d-showroom/">Unreal 3D showroom</a>
+        <a href="/3d-modelling/">3D modelling</a>
+        <a href="/games/">Games and training games</a>
       </div>
       <div class="footer-col">
         <h4>Contact</h4>

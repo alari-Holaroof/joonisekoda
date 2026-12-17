@@ -738,6 +738,8 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk-silt{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566779;background:#eef2f5;padding:5px 9px;border-radius:7px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
+.tk-link{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600;color:var(--acc)}
+.tk-link:hover{text-decoration:underline}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
@@ -1772,14 +1774,15 @@ footer{background:#1d1c1a;color:#ecebe6}
         <p>Interaktiivista — ostajalle ja asentajalle.</p>
         <div class="teenus"><span class="teenus-ikoon">CONF</span><div><h4><a class="teenus-link" href="/fi/3d-konfiguraattori/">3D-tuotekonfiguraattori →</a></h4><p>Ostaja kokoaa tuotteen; tarjouspyyntö tulee valmiin kokoonpanon kanssa.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">AR</span><div><h4><a class="teenus-link" href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR) →</a></h4><p>Tuote täydessä koossa ostajan pihalla tai huoneessa, ilman sovellusta.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">UE</span><div><h4><a class="teenus-link" href="/fi/3d-showroom/">Unreal 3D -showroom →</a></h4><p>Näyttelyalue tai talomallisto reaaliaikaisena 3D:nä, striimattuna selaimeen ja puhelimeen.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">360</span><div><h4>3D-tuotekatselin</h4><p>Pyörivä, zoomattava tuote tuotesivulla — yksi koodirivi.</p></div></div>
-        <div class="teenus"><span class="teenus-ikoon">GAME</span><div><h4>Koulutuspeli</h4><p>Asentaja kokoaa tuotteen virtuaalisesti ennen oikeaa työtä.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">GAME</span><div><h4><a class="teenus-link" href="/fi/pelit/">Koulutus- ja myyntipelit →</a></h4><p>Asentaja kokoaa tuotteen virtuaalisesti ennen oikeaa työtä.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">▶</span><div><h4>Tuote- &amp; kokoonpanoanimaatio</h4><p>Myyntiin, tuotesivulle, asennusohjeeseen ja sisäiseen koulutukseen.</p></div></div>
       </div>
       <div class="teenus-grupp">
         <h3>Tuotanto &amp; asennus</h3>
         <p>Tekninen dokumentaatio samasta mallista.</p>
-        <div class="teenus"><span class="teenus-ikoon">3D</span><div><h4>3D-mallinnus</h4><p>Yksityiskohtainen malli rakenteesta ja liitoksista — ongelmat näkyvät ennen sahausta.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">3D</span><div><h4><a class="teenus-link" href="/fi/3d-mallinnus/">3D-mallinnus →</a></h4><p>Yksityiskohtainen malli rakenteesta ja liitoksista — ongelmat näkyvät ennen sahausta.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">CUT</span><div><h4><a class="teenus-link" href="/fi/tuotantopiirustukset/">Tuotantopiirustukset &amp; sahauslistat →</a></h4><p>Kokoonpanopiirustukset, osaluettelo (BOM) ja sahauslistat.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">→</span><div><h4><a class="teenus-link" href="/fi/asennusohjeet/">Asennusohjeet →</a></h4><p>Vaihe vaiheelta: osat, sijainnit, liitokset ja kiinnikkeet; turva-alueen kaavio.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">✓</span><div><h4>Dokumentaation tarkastus</h4><p>Olemassa olevien projektien tarkastus ja yhdenmukaistaminen yhteen tuotantologiikkaan.</p></div></div>
@@ -1933,52 +1936,10 @@ footer{background:#1d1c1a;color:#ecebe6}
       <article class="tk">
         <div class="tk-meedia">
           <picture>
-            <source type="image/webp" srcset="/pildid/toos/toos-showroom.webp">
-            <img src="/pildid/toos/toos-showroom.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Selaimeen striimattu 3D-showroom: näyttelyalue ylhäältä ja sama showroom puhelimessa">
-          </picture>
-          <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">Unreal Engine · striimi</span>
-          <h3>3D-showroom talotoimittajalle</h3>
-          <p>Kiinteistöshowroom selaimessa: ostaja kävelee näyttelyalueella, valitsee talon, katsoo sisälle ja pyytää tarjouksen. Unreal Engine renderöi GPU-palvelimella ja striimaa kuvan selaimeen — toimii myös puhelimessa, mitään ei tarvitse ladata.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="/pildid/toos/toos-mobel.webp">
-            <img src="/pildid/toos/toos-mobel.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Huonekalukonfiguraattori kahdeksalla tuotesarjalla: musta hylly huoneessa, sarjan, koon ja sävyn valinta">
-          </picture>
-          <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">Asiakasprojekti</span>
-          <h3>Huonekalukonfiguraattori useilla tuotesarjoilla</h3>
-          <p>Hyllyjen ja säilytyskalusteiden valmistaja — kahdeksan tuotesarjaa yhdessä konfiguraattorissa. Ostaja valitsee sarjan, koon, ovet ja sävyn, näkee hinnan heti, katsoo kalustetta AR:ssä omassa huoneessaan ja lisää sen verkkokaupan ostoskoriin.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="/pildid/toos/toos-moodulmaja.webp">
-            <img src="/pildid/toos/toos-moodulmaja.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Moduulitalo 3D-katselimessa ylhäältä, katto poistettu: huoneet, kalusteet ja valaistus">
-          </picture>
-          <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">3D-katselin + AR</span>
-          <h3>Moduulitalo — leikkausnäkymä</h3>
-          <p>Katto nousee pois ja koko pohjaratkaisu näkyy ylhäältä: huoneet, kalusteet ja valaistus. Ostaja vaihtaa julkisivun ja katon sävyä, kävelee sisällä ja sijoittaa talon AR:ssä 1:1 omalle tontilleen.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
             <source type="image/webp" srcset="/pildid/toos/toos-palkmaja.webp">
             <img src="/pildid/toos/toos-palkmaja.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfiguraattori työn alla: hirsiset piharakennukset">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-palkmaja-960.mp4" data-src-telefon="video/toos/toos-palkmaja-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-palkmaja-960.mp4" data-src-telefon="/video/toos/toos-palkmaja-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
         </div>
         <div class="tk-sisu">
@@ -1993,7 +1954,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-palkmaja-plaan.webp">
             <img src="/pildid/toos/toos-palkmaja-plaan.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfiguraattori työn alla: hirsiset piharakennukset">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-palkmaja-plaan-960.mp4" data-src-telefon="video/toos/toos-palkmaja-plaan-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-palkmaja-plaan-960.mp4" data-src-telefon="/video/toos/toos-palkmaja-plaan-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
         </div>
         <div class="tk-sisu">
@@ -2008,7 +1969,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-garderoob.webp">
             <img src="/pildid/toos/toos-garderoob.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfiguraattori työn alla: mittatilausvaatekaapit">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-garderoob-960.mp4" data-src-telefon="video/toos/toos-garderoob-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-garderoob-960.mp4" data-src-telefon="/video/toos/toos-garderoob-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
         </div>
         <div class="tk-sisu">
@@ -2023,7 +1984,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-kook.webp">
             <img src="/pildid/toos/toos-kook.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfiguraattori työn alla: keittiökalusteet">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-kook-960.mp4" data-src-telefon="video/toos/toos-kook-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-kook-960.mp4" data-src-telefon="/video/toos/toos-kook-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
         </div>
         <div class="tk-sisu">
@@ -2038,7 +1999,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-aed.webp">
             <img src="/pildid/toos/toos-aed.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfiguraattori työn alla: aidat ja portit">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-aed-960.mp4" data-src-telefon="video/toos/toos-aed-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-aed-960.mp4" data-src-telefon="/video/toos/toos-aed-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
         </div>
         <div class="tk-sisu">
@@ -2053,7 +2014,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-kalkulaator.webp">
             <img src="/pildid/toos/toos-kalkulaator.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Laskuri työn alla: rakennusmateriaalit">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-kalkulaator-960.mp4" data-src-telefon="video/toos/toos-kalkulaator-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-kalkulaator-960.mp4" data-src-telefon="/video/toos/toos-kalkulaator-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Yksityinen esikatselu</span></span>
         </div>
         <div class="tk-sisu">
@@ -2063,13 +2024,26 @@ footer{background:#1d1c1a;color:#ecebe6}
         </div>
       </article>
     </div>
-    <div class="tk-ala" id="modelleerimine">
-      <div class="eyebrow">3D-mallinnus</div>
-      <h3 class="tk-ala-pealkiri">Mallit, jotka kestävät tarkastelun läheltäkin.</h3>
-      <p class="tk-ala-tekst">Tuotemallit verkkoon ja AR:ään — sulavat kaarevuudet, aidot materiaalit ja niin kevyet, että puhelin jaksaa.</p>
+    <div class="tk-ala" id="veel">
+      <div class="eyebrow">Konfiguraattorien lisäksi</div>
+      <h3 class="tk-ala-pealkiri">Showroomit, mallit ja pelit.</h3>
     </div>
-    <div class="tk-grid tk-grid-2">
-      <article class="tk">
+    <div class="tk-grid">
+      <article class="tk" id="showroom">
+        <div class="tk-meedia">
+          <picture>
+            <source type="image/webp" srcset="/pildid/toos/toos-showroom.webp">
+            <img src="/pildid/toos/toos-showroom.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Selaimeen striimattu 3D-showroom: näyttelyalue ylhäältä ja sama showroom puhelimessa">
+          </picture>
+        </div>
+        <div class="tk-sisu">
+          <span class="tk-silt">Unreal Engine · striimi</span>
+          <h3>Unreal 3D -showroom</h3>
+          <p>Reaaliaikainen showroom selaimessa ja puhelimessa: ostaja kävelee näyttelyalueella, vertailee taloja ja pyytää tarjouksen.</p>
+          <a class="tk-link" href="/fi/3d-showroom/">Lue lisää →</a>
+        </div>
+      </article>
+      <article class="tk" id="modelleerimine">
         <div class="tk-meedia">
           <picture>
             <source type="image/webp" srcset="/pildid/modelleerimine/tynn.webp">
@@ -2078,59 +2052,24 @@ footer{background:#1d1c1a;color:#ecebe6}
         </div>
         <div class="tk-sisu">
           <span class="tk-silt">3D-malli</span>
-          <h3>Kylpytynnyrin akryylisisäosa</h3>
-          <p>Rakennettu uudelleen tehtaan yksinkertaistetusta tiedostosta: jokainen kaarevuus laskettiin uudelleen, jotta kiilto kulkee sulavasti eikä tahkoja näy. Istuin, portaat ja kaikki 18 suutinta paikallaan — selaimessa noin 2 Mt.</p>
+          <h3>3D-mallinnus</h3>
+          <p>Verkkovalmiit mallit valokuvista, piirustuksista, CAD-tiedostoista tai skannauksista — konfiguraattoreihin, AR:ään, 360° näkymiin ja renderöinteihin.</p>
+          <a class="tk-link" href="/fi/3d-mallinnus/">Lue lisää →</a>
         </div>
       </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="/pildid/modelleerimine/diivan.webp">
-            <img src="/pildid/modelleerimine/diivan.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Moduulisohvan moduulin 3D-malli bouclé-kankaalla, pyörii 360°">
-          </picture>
-          <video class="tk-video" data-src="/video/modelleerimine/diivan-960.mp4" data-src-telefon="video/modelleerimine/diivan-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">3D-malli</span>
-          <h3>Moduulisohvan moduuli</h3>
-          <p>Pehmeät pyöreät muodot, bouclé-kangas, saumat ja puujalat — mallinnettu näyttelytilan valokuvista; niistä syntyi 360°-näkymä ja reaaliaikainen 3D-malli.</p>
-        </div>
-      </article>
-    </div>
-    <div class="tk-ala" id="mangud">
-      <div class="eyebrow">Pelit</div>
-      <h3 class="tk-ala-pealkiri">Omat pelimme Unreal Enginellä.</h3>
-      <p class="tk-ala-tekst">Sama moottori ja reaaliaikainen 3D, joita käytämme showroomeissa ja koulutuspeleissä.</p>
-    </div>
-    <div class="tk-grid tk-grid-2">
-      <article class="tk">
+      <article class="tk" id="mangud">
         <div class="tk-meedia">
           <picture>
             <source type="image/webp" srcset="/pildid/mangud/roobas.webp">
             <img src="/pildid/mangud/roobas.jpg" width="960" height="540" loading="lazy" decoding="async" alt="ROOBAS-maastoajopeli Unreal Enginellä">
           </picture>
-          <video class="tk-video" data-src="/video/mangud/roobas-960.mp4" data-src-telefon="video/mangud/roobas-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
-          <span class="tk-olek"><i></i><span>Kehitteillä</span></span>
+          <video class="tk-video" data-src="/video/mangud/roobas-960.mp4" data-src-telefon="/video/mangud/roobas-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
         </div>
         <div class="tk-sisu">
-          <span class="tk-silt">Oma peli</span>
-          <h3>ROOBAS — maastoajo</h3>
-          <p>Maastoajoa virolaisissa maisemissa: mutaa, vettä, louhos ja metsäpolkuja, tusina konetta ja oma ajofysiikkamme.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="/pildid/mangud/sild.webp">
-            <img src="/pildid/mangud/sild.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Sillanrakennuspeli: pakettiauto ajaa ristikkosillan yli, jonka sauvat on värjätty jännityksen mukaan">
-          </picture>
-          <video class="tk-video" data-src="/video/mangud/sild-960.mp4" data-src-telefon="video/mangud/sild-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
-          <span class="tk-olek"><i></i><span>Kehitteillä</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">Oma peli</span>
-          <h3>Sild — sillanrakennuspeli</h3>
-          <p>Rakenna ristikkosilta virolaisen joen yli, valitse ajoneuvo ja aja itse yli. Silta taipuu kuorman alla, sauvat vaihtavat väriä jännityksen mukaan ja murtuvat ylikuormituksessa.</p>
+          <span class="tk-silt">Unreal Engine · verkko</span>
+          <h3>Pelit</h3>
+          <p>Koulutus- ja myyntipelit yrityksille sekä omat pelimme ROOBAS ja Sild.</p>
+          <a class="tk-link" href="/fi/pelit/">Lue lisää →</a>
         </div>
       </article>
     </div>
@@ -2319,6 +2258,9 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR)</a>
         <a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset</a>
         <a href="/fi/asennusohjeet/">Asennusohjeet</a>
+        <a href="/fi/3d-showroom/">Unreal 3D -showroom</a>
+        <a href="/fi/3d-mallinnus/">3D-mallinnus</a>
+        <a href="/fi/pelit/">Pelit ja koulutuspelit</a>
       </div>
       <div class="footer-col">
         <h4>Yhteystiedot</h4>

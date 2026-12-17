@@ -605,6 +605,8 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk-silt{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566779;background:#eef2f5;padding:5px 9px;border-radius:7px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
+.tk-link{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600;color:var(--acc)}
+.tk-link:hover{text-decoration:underline}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
@@ -843,7 +845,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-saad h3{font-size:17px;margin-bottom:6px}
 .al-saad h3 a:hover{color:var(--acc)}
 .al-saad p{font-size:14.5px;color:var(--dark-muted)}
-.al-sammud{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.al-sammud{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
 .al-sammud div{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:22px}
 .al-sammud b{display:block;font-family:"Inter",sans-serif;color:var(--acc);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
 .al-sammud p{color:var(--muted);font-size:14.5px}
@@ -852,6 +854,15 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-naited .project-media video.al-video.mangib{opacity:1}
 .al-naited .project-info a{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--acc)}
 .al-blokk{margin-top:56px}
+.al-lisa p{max-width:780px;color:#4a4740;font-size:16.5px;line-height:1.65;margin-bottom:14px}
+.al-lisa p a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+.al-tabel{overflow-x:auto;margin:20px 0 22px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.al-tabel table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:540px}
+.al-tabel th,.al-tabel td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.al-tabel tbody tr:last-child th,.al-tabel tbody tr:last-child td{border-bottom:0}
+.al-tabel thead th{font-weight:600;background:var(--bg2)}
+.al-tabel tbody th{font-weight:600;color:var(--text);width:24%}
+.al-tabel td{color:var(--dark-muted)}
 .al-blokk > h2{font-size:clamp(26px,3vw,36px);margin-bottom:20px}
 @media(max-width:900px){.al-saad,.al-sammud{grid-template-columns:1fr}.al-hero{padding:118px 0 54px}}
 </style>
@@ -883,7 +894,7 @@ footer{background:#1d1c1a;color:#ecebe6}
       <a class="btn btn-primary" href="/et/#kontakt">Räägi oma tootest →</a>
       <a class="btn btn-ghost" href="#naited">Vaata näiteid ↓</a>
     </div>
-    <div class="al-teenused"><a href="/et/3d-konfiguraator/" aria-current="page">3D-tootekonfiguraator</a><a href="/et/liitreaalsus-ar/">Liitreaalsus (AR)</a><a href="/et/tootmisjoonised/">Tootmisjoonised ja lõikelehed</a><a href="/et/paigaldusjuhendid/">Paigaldusjuhendid</a></div>
+    <div class="al-teenused"><a href="/et/3d-konfiguraator/" aria-current="page">3D-tootekonfiguraator</a><a href="/et/liitreaalsus-ar/">Liitreaalsus (AR)</a><a href="/et/tootmisjoonised/">Tootmisjoonised ja lõikelehed</a><a href="/et/paigaldusjuhendid/">Paigaldusjuhendid</a><a href="/et/3d-showroom/">Unreal 3D-showroom</a><a href="/et/3d-modelleerimine/">3D-modelleerimine</a><a href="/et/mangud/">Mängud ja treeningmängud</a></div>
   </div>
 </section>
 
@@ -895,6 +906,8 @@ footer{background:#1d1c1a;color:#ecebe6}
       <h2>Mida saad</h2>
       <div class="al-saad"><div><h3>Päris 3D, mitte fotod</h3><p>Seinad, katused, lavad, kangad, katted — iga valik on mudeli osa, mis ilmub, liigub või muudab tooni.</p></div><div><h3>Hind ja mõõdud kohe</h3><p>Hind, mõõdud ja tehnilised andmed uuenevad iga valikuga, nii et ostja näeb kogu aeg, mida ta saab ja mis see maksab.</p></div><div><h3>Päring koos kombinatsiooniga</h3><p>Valikute kokkuvõte tuleb sulle e-postiga, sinu vormi või CRM-i. E-poe sidumine (nt WooCommerce) loeb e-poest kehtivaid hindu ja lisab toote ostukorvi.</p></div><div><h3>AR samast konfiguratsioonist</h3><p>Telefonis avab ostja just kokku pandud toote oma õues või toas päris mõõdus.</p></div><div><h3>Igal kodulehel</h3><p>WordPress, Shopify, Wix või oma leht — üks koodirida või eraldi aadress.</p></div><div><h3>Mitu keelt</h3><p>Liidese tekstid tulevad tõlketabelist, nii et uus keel ei nõua uut arendust.</p></div></div>
     </div>
+
+
 
     <div class="al-blokk">
       <h2>Kuidas see käib</h2>
@@ -925,8 +938,12 @@ footer{background:#1d1c1a;color:#ecebe6}
           <div class="project-info"><small>Näidis</small><h3>Katamaraan</h3><p>4 mootorivalikut, 5 kerevärvi, bimini, T-top või hardtop, kaptenivaade ja andmed kohe.</p><a href="https://3d.joonisekoda.ee/kaater/" target="_blank" rel="noopener">Ava näidis →</a></div>
         </article>
         <article class="project">
-          <div class="project-media"><img src="/pildid/toos/toos-riiul.webp" alt="Töös olev konfiguraator: riiulisüsteemid" loading="lazy" decoding="async"><video class="al-video" data-src="/video/toos/toos-riiul-960.mp4" muted loop playsinline preload="none"></video></div>
-          <div class="project-info"><small>Kliendiprojekt</small><h3>Riiulisüsteemid</h3><p>Riiulisüsteemi tootja — ostja valib mõõdu, puidutooni ja uksed ning riiul ehitub 3D-s kohe ümber. Sama riiulit saab AR-is oma toas vaadata.</p></div>
+          <div class="project-media"><img src="/pildid/toos/toos-mobel.webp" alt="Mööblikonfiguraator kaheksa sarjaga: must riiul toas, sarja, mõõdu ja tooni valik" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>Kliendiprojekt</small><h3>Mööblikonfiguraator mitme sarjaga</h3><p>Riiulite ja hoiumööbli tootja — kaheksa sarja ühes konfiguraatoris. Ostja valib sarja, mõõdu, uksed ja tooni, näeb hinda kohe, vaatab mööblit AR-is oma toas ja lisab selle e-poe ostukorvi.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-media"><img src="/pildid/toos/toos-moodulmaja.webp" alt="Moodulmaja 3D-vaaturis pealtvaates, katus eemaldatud: toad, mööbel ja valgustus" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>3D-vaatur + AR</small><h3>Moodulmaja — lõikevaade</h3><p>Katus tuleb pealt ära ja kogu planeering on näha: toad, mööbel ja valgustus. Ostja vahetab fassaadi ja katuse tooni, jalutab sees ringi ning paneb maja AR-is 1:1 oma krundile.</p></div>
         </article>
         <article class="project">
           <div class="project-media"><img src="/pildid/toos/toos-palkmaja.webp" alt="Töös olev konfiguraator: palk-aiamajad" loading="lazy" decoding="async"><video class="al-video" data-src="/video/toos/toos-palkmaja-960.mp4" muted loop playsinline preload="none"></video></div>
@@ -967,7 +984,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 
     <div class="al-blokk">
       <h2>Teised teenused</h2>
-      <div class="al-saad"><div><h3><a href="/et/liitreaalsus-ar/">Liitreaalsus (AR) →</a></h3><p>Veebi-AR tootjatele: ostja paneb toote päris mõõdus oma õuele või tuppa otse tootelehelt. Rakendust pole vaja, töötab iPhone'is ja Androidis.</p></div><div><h3><a href="/et/tootmisjoonised/">Tootmisjoonised ja lõikelehed →</a></h3><p>Tootmisjoonised, detailide loend (BOM), lõikelehed ja saeliini nimekirjad puittoodetele ühest 3D-mudelist. Iga detail oma tähisega.</p></div><div><h3><a href="/et/paigaldusjuhendid/">Paigaldusjuhendid →</a></h3><p>Samm-sammult paigaldus- ja koostejuhendid sinu 3D-mudelist: detailid, asukohad, ühendused, kinnitused ja ohutusala plaan.</p></div></div>
+      <div class="al-saad"><div><h3><a href="/et/liitreaalsus-ar/">Liitreaalsus (AR) →</a></h3><p>Veebi-AR tootjatele: ostja paneb toote päris mõõdus oma õuele või tuppa otse tootelehelt. Rakendust pole vaja, töötab iPhone'is ja Androidis.</p></div><div><h3><a href="/et/tootmisjoonised/">Tootmisjoonised ja lõikelehed →</a></h3><p>Tootmisjoonised, detailide loend (BOM), lõikelehed ja saeliini nimekirjad puittoodetele ühest 3D-mudelist. Iga detail oma tähisega.</p></div><div><h3><a href="/et/paigaldusjuhendid/">Paigaldusjuhendid →</a></h3><p>Samm-sammult paigaldus- ja koostejuhendid sinu 3D-mudelist: detailid, asukohad, ühendused, kinnitused ja ohutusala plaan.</p></div><div><h3><a href="/et/3d-showroom/">Unreal 3D-showroom →</a></h3><p>Unreal Engine'is ehitatud reaalajas 3D-showroom, mis striimitakse brauserisse ja telefoni: ostja jalutab platsil, võrdleb maju ja variante, küsib pakkumist.</p></div><div><h3><a href="/et/3d-modelleerimine/">3D-modelleerimine →</a></h3><p>Veebivalmis 3D-tootemudelid fotodest, joonistest, CAD-failidest või skannidest: puhas geomeetria, päris materjalid, GLB, USDZ ja FBX.</p></div><div><h3><a href="/et/mangud/">Mängud ja treeningmängud →</a></h3><p>Treening- ja müügimängud ettevõtetele Unreal Engine'is ja brauseris: paigaldustreening, simulatsioon ja päris füüsika arvutis ja veebis.</p></div></div>
     </div>
   </div>
 </section>
@@ -1002,6 +1019,9 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a href="/et/liitreaalsus-ar/">Liitreaalsus (AR)</a>
         <a href="/et/tootmisjoonised/">Tootmisjoonised ja lõikelehed</a>
         <a href="/et/paigaldusjuhendid/">Paigaldusjuhendid</a>
+        <a href="/et/3d-showroom/">Unreal 3D-showroom</a>
+        <a href="/et/3d-modelleerimine/">3D-modelleerimine</a>
+        <a href="/et/mangud/">Mängud ja treeningmängud</a>
       </div>
       <div class="footer-col">
         <h4>Kontakt</h4>

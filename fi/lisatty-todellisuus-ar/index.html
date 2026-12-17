@@ -605,6 +605,8 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk-silt{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566779;background:#eef2f5;padding:5px 9px;border-radius:7px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
+.tk-link{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600;color:var(--acc)}
+.tk-link:hover{text-decoration:underline}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
@@ -843,7 +845,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-saad h3{font-size:17px;margin-bottom:6px}
 .al-saad h3 a:hover{color:var(--acc)}
 .al-saad p{font-size:14.5px;color:var(--dark-muted)}
-.al-sammud{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.al-sammud{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
 .al-sammud div{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:22px}
 .al-sammud b{display:block;font-family:"Inter",sans-serif;color:var(--acc);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
 .al-sammud p{color:var(--muted);font-size:14.5px}
@@ -852,6 +854,15 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-naited .project-media video.al-video.mangib{opacity:1}
 .al-naited .project-info a{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--acc)}
 .al-blokk{margin-top:56px}
+.al-lisa p{max-width:780px;color:#4a4740;font-size:16.5px;line-height:1.65;margin-bottom:14px}
+.al-lisa p a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+.al-tabel{overflow-x:auto;margin:20px 0 22px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.al-tabel table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:540px}
+.al-tabel th,.al-tabel td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.al-tabel tbody tr:last-child th,.al-tabel tbody tr:last-child td{border-bottom:0}
+.al-tabel thead th{font-weight:600;background:var(--bg2)}
+.al-tabel tbody th{font-weight:600;color:var(--text);width:24%}
+.al-tabel td{color:var(--dark-muted)}
 .al-blokk > h2{font-size:clamp(26px,3vw,36px);margin-bottom:20px}
 @media(max-width:900px){.al-saad,.al-sammud{grid-template-columns:1fr}.al-hero{padding:118px 0 54px}}
 </style>
@@ -883,7 +894,7 @@ footer{background:#1d1c1a;color:#ecebe6}
       <a class="btn btn-primary" href="/fi/#kontakt">Kertokaa tuotteestanne →</a>
       <a class="btn btn-ghost" href="#naited">Katso esimerkit ↓</a>
     </div>
-    <div class="al-teenused"><a href="/fi/3d-konfiguraattori/">3D-tuotekonfiguraattori</a><a href="/fi/lisatty-todellisuus-ar/" aria-current="page">Lisätty todellisuus (AR)</a><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat</a><a href="/fi/asennusohjeet/">Asennusohjeet</a></div>
+    <div class="al-teenused"><a href="/fi/3d-konfiguraattori/">3D-tuotekonfiguraattori</a><a href="/fi/lisatty-todellisuus-ar/" aria-current="page">Lisätty todellisuus (AR)</a><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat</a><a href="/fi/asennusohjeet/">Asennusohjeet</a><a href="/fi/3d-showroom/">Unreal 3D -showroom</a><a href="/fi/3d-mallinnus/">3D-mallinnus</a><a href="/fi/pelit/">Pelit ja koulutuspelit</a></div>
   </div>
 </section>
 
@@ -895,6 +906,8 @@ footer{background:#1d1c1a;color:#ecebe6}
       <h2>Mitä saatte</h2>
       <div class="al-saad"><div><h3>Tuotteenne AR-malli</h3><p>Optimoitu puhelimille: riittävän kevyt avautuakseen nopeasti, riittävän tarkka näyttääkseen aidolta.</p></div><div><h3>Painike tuotesivulle</h3><p>Puhelimessa se avaa AR:n suoraan; tietokoneella se näyttää QR-koodin, joka avaa saman tuotteen puhelimessa.</p></div><div><h3>Ostajan oma kokoonpano</h3><p>Konfiguraattorin kanssa AR näyttää juuri sen koon, värin ja lisävarusteet, jotka ostaja valitsi.</p></div><div><h3>Puhelimen omat katselimet, ei sovellusta</h3><p>Apple AR Quick Look iPhonessa ja Google Scene Viewer Androidissa — katselimet, jotka ovat jo valmiina puhelimessa.</p></div></div>
     </div>
+
+
 
     <div class="al-blokk">
       <h2>Miten se toimii</h2>
@@ -935,7 +948,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 
     <div class="al-blokk">
       <h2>Muut palvelut</h2>
-      <div class="al-saad"><div><h3><a href="/fi/3d-konfiguraattori/">3D-tuotekonfiguraattori →</a></h3><p>Selaimessa toimiva 3D-konfiguraattori, jossa ostaja rakentaa tuotteenne: mallit, koot, materiaalit, lisävarusteet, hinta ja AR. Ei sovellusta. Tehty Virossa.</p></div><div><h3><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat →</a></h3><p>Tuotantopiirustukset, osaluettelot (BOM), sahauslistat ja sahalinjaluettelot puutuotteille yhdestä 3D-mallista. Jokaisella osalla oma merkintä.</p></div><div><h3><a href="/fi/asennusohjeet/">Asennusohjeet →</a></h3><p>Vaiheittaiset asennus- ja kokoamisohjeet 3D-mallistanne: osat, sijainnit, liitokset, kiinnikkeet ja turva-alueen kaavio.</p></div></div>
+      <div class="al-saad"><div><h3><a href="/fi/3d-konfiguraattori/">3D-tuotekonfiguraattori →</a></h3><p>Selaimessa toimiva 3D-konfiguraattori, jossa ostaja rakentaa tuotteenne: mallit, koot, materiaalit, lisävarusteet, hinta ja AR. Ei sovellusta. Tehty Virossa.</p></div><div><h3><a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat →</a></h3><p>Tuotantopiirustukset, osaluettelot (BOM), sahauslistat ja sahalinjaluettelot puutuotteille yhdestä 3D-mallista. Jokaisella osalla oma merkintä.</p></div><div><h3><a href="/fi/asennusohjeet/">Asennusohjeet →</a></h3><p>Vaiheittaiset asennus- ja kokoamisohjeet 3D-mallistanne: osat, sijainnit, liitokset, kiinnikkeet ja turva-alueen kaavio.</p></div><div><h3><a href="/fi/3d-showroom/">Unreal 3D -showroom →</a></h3><p>Unreal Enginellä rakennettu reaaliaikainen 3D-showroom selaimeen ja puhelimeen: ostaja kävelee alueella, vertailee taloja ja pyytää tarjouksen.</p></div><div><h3><a href="/fi/3d-mallinnus/">3D-mallinnus →</a></h3><p>Verkkovalmiit 3D-tuotemallit valokuvista, piirustuksista, CAD:stä tai skannauksista: puhdas geometria, oikeat materiaalit, GLB, USDZ ja FBX.</p></div><div><h3><a href="/fi/pelit/">Pelit ja koulutuspelit →</a></h3><p>Koulutus- ja myyntipelit yrityksille Unreal Enginellä ja selaimeen: asennuskoulutus, simulaatio ja todellinen fysiikka tietokoneella ja verkossa.</p></div></div>
     </div>
   </div>
 </section>
@@ -970,6 +983,9 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a href="/fi/lisatty-todellisuus-ar/">Lisätty todellisuus (AR)</a>
         <a href="/fi/tuotantopiirustukset/">Tuotantopiirustukset ja sahauslistat</a>
         <a href="/fi/asennusohjeet/">Asennusohjeet</a>
+        <a href="/fi/3d-showroom/">Unreal 3D -showroom</a>
+        <a href="/fi/3d-mallinnus/">3D-mallinnus</a>
+        <a href="/fi/pelit/">Pelit ja koulutuspelit</a>
       </div>
       <div class="footer-col">
         <h4>Yhteystiedot</h4>

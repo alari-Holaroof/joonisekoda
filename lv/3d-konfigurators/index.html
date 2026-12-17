@@ -605,6 +605,8 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk-silt{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566779;background:#eef2f5;padding:5px 9px;border-radius:7px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
+.tk-link{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600;color:var(--acc)}
+.tk-link:hover{text-decoration:underline}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
@@ -843,7 +845,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-saad h3{font-size:17px;margin-bottom:6px}
 .al-saad h3 a:hover{color:var(--acc)}
 .al-saad p{font-size:14.5px;color:var(--dark-muted)}
-.al-sammud{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s}
+.al-sammud{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;counter-reset:s}
 .al-sammud div{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:22px}
 .al-sammud b{display:block;font-family:"Inter",sans-serif;color:var(--acc);font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:8px}
 .al-sammud p{color:var(--muted);font-size:14.5px}
@@ -852,6 +854,15 @@ footer{background:#1d1c1a;color:#ecebe6}
 .al-naited .project-media video.al-video.mangib{opacity:1}
 .al-naited .project-info a{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--acc)}
 .al-blokk{margin-top:56px}
+.al-lisa p{max-width:780px;color:#4a4740;font-size:16.5px;line-height:1.65;margin-bottom:14px}
+.al-lisa p a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+.al-tabel{overflow-x:auto;margin:20px 0 22px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.al-tabel table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:540px}
+.al-tabel th,.al-tabel td{padding:12px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.al-tabel tbody tr:last-child th,.al-tabel tbody tr:last-child td{border-bottom:0}
+.al-tabel thead th{font-weight:600;background:var(--bg2)}
+.al-tabel tbody th{font-weight:600;color:var(--text);width:24%}
+.al-tabel td{color:var(--dark-muted)}
 .al-blokk > h2{font-size:clamp(26px,3vw,36px);margin-bottom:20px}
 @media(max-width:900px){.al-saad,.al-sammud{grid-template-columns:1fr}.al-hero{padding:118px 0 54px}}
 </style>
@@ -883,7 +894,7 @@ footer{background:#1d1c1a;color:#ecebe6}
       <a class="btn btn-primary" href="/lv/#kontakt">Pastāstiet par savu produktu →</a>
       <a class="btn btn-ghost" href="#naited">Skatīt piemērus ↓</a>
     </div>
-    <div class="al-teenused"><a href="/lv/3d-konfigurators/" aria-current="page">3D produktu konfigurators</a><a href="/lv/papildinata-realitate-ar/">Papildinātā realitāte (AR)</a><a href="/lv/razosanas-rasejumi/">Ražošanas rasējumi un griešanas saraksti</a><a href="/lv/montazas-instrukcijas/">Montāžas instrukcijas</a></div>
+    <div class="al-teenused"><a href="/lv/3d-konfigurators/" aria-current="page">3D produktu konfigurators</a><a href="/lv/papildinata-realitate-ar/">Papildinātā realitāte (AR)</a><a href="/lv/razosanas-rasejumi/">Ražošanas rasējumi un griešanas saraksti</a><a href="/lv/montazas-instrukcijas/">Montāžas instrukcijas</a><a href="/lv/3d-izstazu-zale/">Unreal 3D izstāžu zāle</a><a href="/lv/3d-modelesana/">3D modelēšana</a><a href="/lv/speles/">Spēles un apmācību spēles</a></div>
   </div>
 </section>
 
@@ -895,6 +906,8 @@ footer{background:#1d1c1a;color:#ecebe6}
       <h2>Ko jūs saņemat</h2>
       <div class="al-saad"><div><h3>Īsts 3D, nevis fotogrāfijas</h3><p>Sienas, jumti, lāvas, audumi, pārsegi — katra iespēja ir modeļa daļa, kas parādās, pārvietojas vai maina krāsu.</p></div><div><h3>Cena un izmēri reāllaikā</h3><p>Cena, izmērs un specifikācija atjaunojas ar katru izvēli, tāpēc pircējs vienmēr zina, pie kā ir.</p></div><div><h3>Pieprasījumi ar precīzu specifikāciju</h3><p>Izvēļu kopsavilkums nonāk pie jums pa e-pastu, jūsu formā vai CRM. Integrācija ar e-veikalu (piemēram, WooCommerce) var nolasīt aktuālās cenas un ievietot produktu grozā.</p></div><div><h3>AR no tās pašas konfigurācijas</h3><p>Tālrunī pircējs atver tikko salikto produktu savā pagalmā vai telpā mērogā 1:1.</p></div><div><h3>Jebkurā vietnē</h3><p>WordPress, Shopify, Wix vai jūsu pašu vietne — viena iegulšanas rindiņa vai lapa ar savu adresi.</p></div><div><h3>Vairākas valodas</h3><p>Saskarni vada tulkojumu tabula, tāpēc jauna valoda nenozīmē jaunu būvējumu.</p></div></div>
     </div>
+
+
 
     <div class="al-blokk">
       <h2>Kā tas notiek</h2>
@@ -925,8 +938,12 @@ footer{background:#1d1c1a;color:#ecebe6}
           <div class="project-info"><small>Demo</small><h3>Katamarāns</h3><p>4 dzinēja varianti, 5 korpusa krāsas, bimini, T-top vai hardtop, skats no stūres vietas un specifikācija reāllaikā.</p><a href="https://3d.joonisekoda.ee/kaater/?keel=en" target="_blank" rel="noopener">Atvērt demo →</a></div>
         </article>
         <article class="project">
-          <div class="project-media"><img src="/pildid/toos/toos-riiul.webp" alt="Konfigurators izstrādē: plauktu sistēmas" loading="lazy" decoding="async"><video class="al-video" data-src="/video/toos/toos-riiul-960.mp4" muted loop playsinline preload="none"></video></div>
-          <div class="project-info"><small>Klienta projekts</small><h3>Plauktu sistēmas</h3><p>Plauktu sistēmu ražotājs — pircējs izvēlas izmēru, koka apdari un durvis, un plaukts acumirklī pārbūvējas 3D. To pašu plauktu var apskatīt savā istabā ar AR.</p></div>
+          <div class="project-media"><img src="/pildid/toos/toos-mobel.webp" alt="Mēbeļu konfigurators ar astoņām produktu sērijām: melns plaukts istabā, sērijas, izmēra un apdares izvēle" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>Klienta projekts</small><h3>Mēbeļu konfigurators ar vairākām produktu sērijām</h3><p>Plauktu un uzglabāšanas mēbeļu ražotājs — astoņas produktu sērijas vienā konfiguratorā. Pircējs izvēlas sēriju, izmēru, durvis un apdari, uzreiz redz cenu, apskata mēbeli AR savā istabā un pievieno to e-veikala grozam.</p></div>
+        </article>
+        <article class="project">
+          <div class="project-media"><img src="/pildid/toos/toos-moodulmaja.webp" alt="Moduļu māja 3D skatītājā no augšas, jumts noņemts: telpas, mēbeles un apgaismojums" loading="lazy" decoding="async"></div>
+          <div class="project-info"><small>3D skatītājs + AR</small><h3>Moduļu māja — griezuma skats</h3><p>Jumts tiek noņemts, un viss plānojums ir redzams no augšas: telpas, mēbeles un apgaismojums. Pircējs maina fasādes un jumta toni, pastaigājas iekšā un novieto māju AR savā zemesgabalā mērogā 1:1.</p></div>
         </article>
         <article class="project">
           <div class="project-media"><img src="/pildid/toos/toos-palkmaja.webp" alt="Konfigurators izstrādē: guļbūves dārza mājas" loading="lazy" decoding="async"><video class="al-video" data-src="/video/toos/toos-palkmaja-960.mp4" muted loop playsinline preload="none"></video></div>
@@ -967,7 +984,7 @@ footer{background:#1d1c1a;color:#ecebe6}
 
     <div class="al-blokk">
       <h2>Citi pakalpojumi</h2>
-      <div class="al-saad"><div><h3><a href="/lv/papildinata-realitate-ar/">Papildinātā realitāte (AR) →</a></h3><p>Tīmekļa papildinātā realitāte ražotājiem: pircējs novieto jūsu produktu savā pagalmā vai telpā pilnā izmērā tieši no produkta lapas. Lietotne nav vajadzīga.</p></div><div><h3><a href="/lv/razosanas-rasejumi/">Ražošanas rasējumi un griešanas saraksti →</a></h3><p>Ražošanas rasējumi, detaļu saraksti (BOM), griešanas un zāģēšanas saraksti koka izstrādājumiem no viena 3D modeļa. Katrai detaļai savs marķējums.</p></div><div><h3><a href="/lv/montazas-instrukcijas/">Montāžas instrukcijas →</a></h3><p>Uzstādīšanas un montāžas instrukcijas soli pa solim no jūsu 3D modeļa: detaļas, pozīcijas, savienojumi, stiprinājumi un drošības zonas plāns.</p></div></div>
+      <div class="al-saad"><div><h3><a href="/lv/papildinata-realitate-ar/">Papildinātā realitāte (AR) →</a></h3><p>Tīmekļa papildinātā realitāte ražotājiem: pircējs novieto jūsu produktu savā pagalmā vai telpā pilnā izmērā tieši no produkta lapas. Lietotne nav vajadzīga.</p></div><div><h3><a href="/lv/razosanas-rasejumi/">Ražošanas rasējumi un griešanas saraksti →</a></h3><p>Ražošanas rasējumi, detaļu saraksti (BOM), griešanas un zāģēšanas saraksti koka izstrādājumiem no viena 3D modeļa. Katrai detaļai savs marķējums.</p></div><div><h3><a href="/lv/montazas-instrukcijas/">Montāžas instrukcijas →</a></h3><p>Uzstādīšanas un montāžas instrukcijas soli pa solim no jūsu 3D modeļa: detaļas, pozīcijas, savienojumi, stiprinājumi un drošības zonas plāns.</p></div><div><h3><a href="/lv/3d-izstazu-zale/">Unreal 3D izstāžu zāle →</a></h3><p>Reāllaika 3D izstāžu zāle Unreal Engine, straumēta uz pārlūku vai tālruni: pircēji staigā pa laukumu, salīdzina mājas un pieprasa piedāvājumu.</p></div><div><h3><a href="/lv/3d-modelesana/">3D modelēšana →</a></h3><p>Tīmeklim gatavi 3D produktu modeļi no fotogrāfijām, rasējumiem, CAD vai skenējumiem: tīra ģeometrija, īsti materiāli, GLB, USDZ un FBX.</p></div><div><h3><a href="/lv/speles/">Spēles un apmācību spēles →</a></h3><p>Apmācību un pārdošanas spēles uzņēmumiem Unreal Engine un pārlūkā: montāžas apmācība, simulācija un īsta fizika datorā un tīmeklī.</p></div></div>
     </div>
   </div>
 </section>
@@ -1002,6 +1019,9 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a href="/lv/papildinata-realitate-ar/">Papildinātā realitāte (AR)</a>
         <a href="/lv/razosanas-rasejumi/">Ražošanas rasējumi un griešanas saraksti</a>
         <a href="/lv/montazas-instrukcijas/">Montāžas instrukcijas</a>
+        <a href="/lv/3d-izstazu-zale/">Unreal 3D izstāžu zāle</a>
+        <a href="/lv/3d-modelesana/">3D modelēšana</a>
+        <a href="/lv/speles/">Spēles un apmācību spēles</a>
       </div>
       <div class="footer-col">
         <h4>Kontakti</h4>

@@ -654,6 +654,8 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk-silt{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566779;background:#eef2f5;padding:5px 9px;border-radius:7px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
+.tk-link{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600;color:var(--acc)}
+.tk-link:hover{text-decoration:underline}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
@@ -1790,14 +1792,15 @@ footer{background:#1d1c1a;color:#ecebe6}
         <p data-et="Interaktiivne — ostjale ja paigaldajale.">Interactive — for the buyer and the installer.</p>
         <div class="teenus"><span class="teenus-ikoon">CONF</span><div><h4><a class="teenus-link" href="/3d-configurator/" data-et-href="/et/3d-konfiguraator/" data-et="3D-tootekonfiguraator →">3D product configurator →</a></h4><p data-et="Ostja paneb toote ise kokku; päring tuleb valmis kombinatsiooniga.">The buyer builds the product; the enquiry arrives with the combination.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">AR</span><div><h4><a class="teenus-link" href="/augmented-reality/" data-et-href="/et/liitreaalsus-ar/" data-et="Liitreaalsus (AR) →">Augmented reality (AR) →</a></h4><p data-et="Toode päris mõõdus ostja õues või toas, ilma rakenduseta.">The product at full size in the buyer's yard or room, no app.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">UE</span><div><h4><a class="teenus-link" href="/3d-showroom/" data-et-href="/et/3d-showroom/" data-et="Unreal 3D-showroom →">Unreal 3D showroom →</a></h4><p data-et="Näidisplats või majade valik reaalajas 3D-s, striimitud brauserisse ja telefoni.">A show plot or a house range in real-time 3D, streamed to the browser and phone.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">360</span><div><h4 data-et="3D-tootevaatur">3D product viewer</h4><p data-et="Pöörlev ja suumitav toode tootelehel, üks koodirida.">A rotating, zoomable product on the product page — one line of code.</p></div></div>
-        <div class="teenus"><span class="teenus-ikoon">GAME</span><div><h4 data-et="Treeningmäng">Training game</h4><p data-et="Paigaldaja paneb toote virtuaalselt kokku enne päris paigaldust.">The installer assembles the product virtually before the real job.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">GAME</span><div><h4><a class="teenus-link" href="/games/" data-et-href="/et/mangud/" data-et="Treening- ja müügimängud →">Training &amp; sales games →</a></h4><p data-et="Paigaldaja paneb toote virtuaalselt kokku enne päris paigaldust.">The installer assembles the product virtually before the real job.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">▶</span><div><h4 data-et="Toote- ja koosteanimatsioon">Product &amp; assembly animation</h4><p data-et="Müügiks, tootelehele, juhendisse ja sisekoolitusse.">For sales, the product page, the manual and in-house training.</p></div></div>
       </div>
       <div class="teenus-grupp">
         <h3 data-et="Tootmine ja paigaldus">Production &amp; installation</h3>
         <p data-et="Tehniline dokumentatsioon samast mudelist.">Technical documentation from the same model.</p>
-        <div class="teenus"><span class="teenus-ikoon">3D</span><div><h4 data-et="3D-mudeldamine">3D modelling</h4><p data-et="Detailne mudel konstruktsioonist ja sõlmedest — vead tulevad välja enne saagimist.">A detailed model of the structure and joints — problems surface before cutting.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">3D</span><div><h4><a class="teenus-link" href="/3d-modelling/" data-et-href="/et/3d-modelleerimine/" data-et="3D-modelleerimine →">3D modelling →</a></h4><p data-et="Detailne mudel konstruktsioonist ja sõlmedest — vead tulevad välja enne saagimist.">A detailed model of the structure and joints — problems surface before cutting.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">CUT</span><div><h4><a class="teenus-link" href="/production-drawings/" data-et-href="/et/tootmisjoonised/" data-et="Tootmisjoonised ja lõikelehed →">Production drawings &amp; cutting lists →</a></h4><p data-et="Koostejoonised, detailide loend ja saeliini nimekiri.">Assembly drawings, parts list (BOM) and saw-line lists.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">→</span><div><h4><a class="teenus-link" href="/installation-manuals/" data-et-href="/et/paigaldusjuhendid/" data-et="Paigaldusjuhendid →">Installation manuals →</a></h4><p data-et="Samm-sammult: detailid, asukohad, ühendused ja kinnitused; ohutusala plaan.">Step by step: parts, positions, connections and fasteners; safety zone plan.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">✓</span><div><h4 data-et="Dokumentatsiooni audit">Documentation audit</h4><p data-et="Olemasolevate projektide kontroll ja viimine ühtseks tootmisloogikaks.">Checking existing projects and bringing them into one production logic.</p></div></div>
@@ -1955,48 +1958,6 @@ footer{background:#1d1c1a;color:#ecebe6}
       <article class="tk">
         <div class="tk-meedia">
           <picture>
-            <source type="image/webp" srcset="pildid/toos/toos-showroom.webp">
-            <img src="pildid/toos/toos-showroom.jpg" width="960" height="540" loading="lazy" decoding="async" alt="3D showroom streamed to the browser: aerial view of the show plot and the same showroom on a phone" data-et-alt="3D-showroom striimina brauseris: näidisplatsi linnulennuvaade ja sama showroom telefonis">
-          </picture>
-          <span class="tk-olek"><i></i><span data-et="Privaatne eelvaade">Private preview</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt" data-et="Unreal Engine · striim">Unreal Engine · stream</span>
-          <h3 data-et="3D-showroom majatootjale">3D showroom for a house builder</h3>
-          <p data-et="Kinnisvara showroom brauseris: ostja jalutab näidisplatsil ringi, valib maja, vaatab sisse ja küsib pakkumist. Unreal Engine renderdab GPU-serveris ja striimib pildi brauserisse — töötab ka telefonis, midagi ei pea alla laadima.">A real-estate showroom in the browser: the buyer walks around the show plot, picks a house, looks inside and asks for a quote. Unreal Engine renders on a GPU server and streams the picture to the browser — it works on a phone too, nothing to download.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="pildid/toos/toos-mobel.webp">
-            <img src="pildid/toos/toos-mobel.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Furniture configurator with eight product lines: a black shelving unit in a room, product line, size and finish selection" data-et-alt="Mööblikonfiguraator kaheksa sarjaga: must riiul toas, sarja, mõõdu ja tooni valik">
-          </picture>
-          <span class="tk-olek"><i></i><span data-et="Privaatne eelvaade">Private preview</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt" data-et="Kliendiprojekt">Client project</span>
-          <h3 data-et="Mööblikonfiguraator mitme sarjaga">Furniture configurator with several product lines</h3>
-          <p data-et="Riiulite ja hoiumööbli tootja — kaheksa sarja ühes konfiguraatoris. Ostja valib sarja, mõõdu, uksed ja tooni, näeb hinda kohe, vaatab mööblit AR-is oma toas ja lisab selle e-poe ostukorvi.">Shelving and storage furniture maker — eight product lines in one configurator. The buyer picks the line, size, doors and finish, sees the price straight away, checks the piece in their own room in AR and adds it to the web-shop cart.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="pildid/toos/toos-moodulmaja.webp">
-            <img src="pildid/toos/toos-moodulmaja.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Modular house in a 3D viewer, seen from above with the roof removed: rooms, furniture and lighting" data-et-alt="Moodulmaja 3D-vaaturis pealtvaates, katus eemaldatud: toad, mööbel ja valgustus">
-          </picture>
-          <span class="tk-olek"><i></i><span data-et="Privaatne eelvaade">Private preview</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt" data-et="3D-vaatur + AR">3D viewer + AR</span>
-          <h3 data-et="Moodulmaja — lõikevaade">Modular house — cut-away view</h3>
-          <p data-et="Katus tuleb pealt ära ja kogu planeering on näha: toad, mööbel ja valgustus. Ostja vahetab fassaadi ja katuse tooni, jalutab sees ringi ning paneb maja AR-is 1:1 oma krundile.">The roof comes off and the whole layout is visible from above: rooms, furniture and lighting. The buyer switches facade and roof colours, walks around inside and places the house on their own plot in AR at 1:1.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
             <source type="image/webp" srcset="pildid/toos/toos-palkmaja.webp">
             <img src="pildid/toos/toos-palkmaja.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Configurator in progress: log garden houses" data-et-alt="Töös olev konfiguraator: palk-aiamajad">
           </picture>
@@ -2085,13 +2046,26 @@ footer{background:#1d1c1a;color:#ecebe6}
         </div>
       </article>
     </div>
-    <div class="tk-ala" id="modelleerimine">
-      <div class="eyebrow" data-et="3D-modelleerimine">3D modelling</div>
-      <h3 class="tk-ala-pealkiri" data-et="Mudelid, mis peavad vastu ka lähedalt.">Models that hold up close.</h3>
-      <p class="tk-ala-tekst" data-et="Tootemudelid veebi ja AR-i jaoks — sujuvad kumerused, päris materjalid ja piisavalt kerged, et telefon jaksaks.">Product models for the web and AR — smooth curves, real materials and light enough for a phone.</p>
+    <div class="tk-ala" id="veel">
+      <div class="eyebrow" data-et="Lisaks konfiguraatoritele">Beyond configurators</div>
+      <h3 class="tk-ala-pealkiri" data-et="Showroomid, mudelid ja mängud.">Showrooms, models and games.</h3>
     </div>
-    <div class="tk-grid tk-grid-2">
-      <article class="tk">
+    <div class="tk-grid">
+      <article class="tk" id="showroom">
+        <div class="tk-meedia">
+          <picture>
+            <source type="image/webp" srcset="pildid/toos/toos-showroom.webp">
+            <img src="pildid/toos/toos-showroom.jpg" width="960" height="540" loading="lazy" decoding="async" alt="3D showroom streamed to the browser: aerial view of the show plot and the same showroom on a phone" data-et-alt="3D-showroom striimina brauseris: näidisplatsi linnulennuvaade ja sama showroom telefonis">
+          </picture>
+        </div>
+        <div class="tk-sisu">
+          <span class="tk-silt" data-et="Unreal Engine · striim">Unreal Engine · stream</span>
+          <h3 data-et="Unreal 3D-showroom">Unreal 3D showroom</h3>
+          <p data-et="Reaalajas showroom brauseris ja telefonis: ostja jalutab näidisplatsil, võrdleb maju ja küsib pakkumist.">A real-time showroom in the browser and on a phone: buyers walk the show plot, compare houses and ask for a quote.</p>
+          <a class="tk-link" href="/3d-showroom/" data-et-href="/et/3d-showroom/" data-et="Loe lähemalt →">Read more →</a>
+        </div>
+      </article>
+      <article class="tk" id="modelleerimine">
         <div class="tk-meedia">
           <picture>
             <source type="image/webp" srcset="pildid/modelleerimine/tynn.webp">
@@ -2100,59 +2074,24 @@ footer{background:#1d1c1a;color:#ecebe6}
         </div>
         <div class="tk-sisu">
           <span class="tk-silt" data-et="3D-mudel">3D model</span>
-          <h3 data-et="Kümblustünni akrüülsisu">Acrylic hot-tub insert</h3>
-          <p data-et="Ehitatud uuesti tehase lihtsustatud failist: iga kumerus arvutatud ümber, et läige jookseks sujuvalt ja tahke ei paistaks. Iste, astmed ja kõik 18 düüsi paigas — brauseris umbes 2 MB.">Rebuilt from a low-poly factory file: every curve recalculated so the gloss runs smoothly with no visible facets. Seat, steps and all 18 jets in place — about 2 MB in the browser.</p>
+          <h3 data-et="3D-modelleerimine">3D modelling</h3>
+          <p data-et="Veebivalmis mudelid fotodest, joonistest, CAD-failidest või skannidest — konfiguraatorile, AR-ile, 360° vaatele ja renderdustele.">Web-ready models from photos, drawings, CAD or scans — for configurators, AR, 360° views and renders.</p>
+          <a class="tk-link" href="/3d-modelling/" data-et-href="/et/3d-modelleerimine/" data-et="Loe lähemalt →">Read more →</a>
         </div>
       </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="pildid/modelleerimine/diivan.webp">
-            <img src="pildid/modelleerimine/diivan.jpg" width="960" height="540" loading="lazy" decoding="async" alt="3D model of a modular sofa section in boucle fabric, turning 360°" data-et-alt="Mooduldiivani mooduli 3D-mudel boucle-kangaga, pöörleb 360°">
-          </picture>
-          <video class="tk-video" data-src="video/modelleerimine/diivan-960.mp4" data-src-telefon="video/modelleerimine/diivan-640.mp4" muted loop playsinline autoplay preload="none"></video>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt" data-et="3D-mudel">3D model</span>
-          <h3 data-et="Mooduldiivani moodul">Modular sofa section</h3>
-          <p data-et="Pehmed ümarad vormid, boucle-kangas, õmblused ja puitjalad — modelleeritud näidissaali fotode järgi; sellest said 360° vaade ja reaalajas 3D-mudel.">Soft, rounded upholstery with boucle fabric, seams and wooden feet — modelled from showroom photos and turned into a 360° view and a real-time 3D model.</p>
-        </div>
-      </article>
-    </div>
-    <div class="tk-ala" id="mangud">
-      <div class="eyebrow" data-et="Mängud">Games</div>
-      <h3 class="tk-ala-pealkiri" data-et="Meie oma mängud Unreal Engine'is.">Our own games in Unreal Engine.</h3>
-      <p class="tk-ala-tekst" data-et="Sama mootor ja reaalajas 3D, mida kasutame showroomides ja treeningmängudes.">The same engine and real-time 3D we use for showrooms and training games.</p>
-    </div>
-    <div class="tk-grid tk-grid-2">
-      <article class="tk">
+      <article class="tk" id="mangud">
         <div class="tk-meedia">
           <picture>
             <source type="image/webp" srcset="pildid/mangud/roobas.webp">
             <img src="pildid/mangud/roobas.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Off-road driving game ROOBAS in Unreal Engine" data-et-alt="Maastikusõidu mäng ROOBAS Unreal Engine'is">
           </picture>
           <video class="tk-video" data-src="video/mangud/roobas-960.mp4" data-src-telefon="video/mangud/roobas-640.mp4" muted loop playsinline autoplay preload="none"></video>
-          <span class="tk-olek"><i></i><span data-et="Arenduses">In development</span></span>
         </div>
         <div class="tk-sisu">
-          <span class="tk-silt" data-et="Oma mäng">Own game</span>
-          <h3 data-et="ROOBAS — maastikusõit">ROOBAS — off-road driving</h3>
-          <p data-et="Maastikusõit Eesti looduses: muda, vesi, karjäär ja metsarajad, tosin masinat ja meie oma sõidufüüsika.">Off-road driving through Estonian landscapes: mud, water, a quarry and forest tracks, with a dozen machines and our own driving physics.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="pildid/mangud/sild.webp">
-            <img src="pildid/mangud/sild.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Bridge-building game: a van drives over a truss bridge whose members are coloured by stress" data-et-alt="Sillaehitusmäng: kaubik sõidab üle sõrestiksilla, mille vardad on pinge järgi värvitud">
-          </picture>
-          <video class="tk-video" data-src="video/mangud/sild-960.mp4" data-src-telefon="video/mangud/sild-640.mp4" muted loop playsinline autoplay preload="none"></video>
-          <span class="tk-olek"><i></i><span data-et="Arenduses">In development</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt" data-et="Oma mäng">Own game</span>
-          <h3 data-et="Sild — sillaehitusmäng">Sild — bridge-building game</h3>
-          <p data-et="Ehita sõrestiksild üle Eesti jõe, vali sõiduk ja sõida ise üle. Sild paindub koormuse all, vardad muudavad pinge järgi värvi ja murduvad ülekoormusel.">Build a truss bridge over an Estonian river, pick a vehicle and drive across yourself. The bridge bends under load, members change colour with stress and break when overloaded.</p>
+          <span class="tk-silt" data-et="Unreal Engine · veeb">Unreal Engine · web</span>
+          <h3 data-et="Mängud">Games</h3>
+          <p data-et="Treening- ja müügimängud ettevõtetele ning meie oma mängud ROOBAS ja Sild.">Training and sales games for companies, plus our own games ROOBAS and Sild.</p>
+          <a class="tk-link" href="/games/" data-et-href="/et/mangud/" data-et="Loe lähemalt →">Read more →</a>
         </div>
       </article>
     </div>
@@ -2341,6 +2280,9 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a href="/augmented-reality/" data-et-href="/et/liitreaalsus-ar/" data-et="Liitreaalsus (AR)">Augmented reality (AR)</a>
         <a href="/production-drawings/" data-et-href="/et/tootmisjoonised/" data-et="Tootmisjoonised">Production drawings</a>
         <a href="/installation-manuals/" data-et-href="/et/paigaldusjuhendid/" data-et="Paigaldusjuhendid">Installation manuals</a>
+        <a href="/3d-showroom/" data-et-href="/et/3d-showroom/" data-et="Unreal 3D-showroom">Unreal 3D showroom</a>
+        <a href="/3d-modelling/" data-et-href="/et/3d-modelleerimine/" data-et="3D-modelleerimine">3D modelling</a>
+        <a href="/games/" data-et-href="/et/mangud/" data-et="Mängud ja treeningmängud">Games and training games</a>
       </div>
       <div class="footer-col">
         <h4 data-et="Kontakt">Contact</h4>

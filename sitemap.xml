@@ -221,4 +221,136 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://joonisekoda.ee/3d-showroom/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/3d-izstazu-zale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/3d-showroom/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/et/3d-showroom/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/3d-izstazu-zale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/3d-showroom/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/fi/3d-showroom/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/3d-izstazu-zale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/3d-showroom/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/lv/3d-izstazu-zale/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/3d-showroom/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/3d-izstazu-zale/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/3d-showroom/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/3d-modelling/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/3d-modelling/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/3d-modelleerimine/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/3d-mallinnus/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/3d-modelesana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/3d-modelling/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/et/3d-modelleerimine/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/3d-modelling/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/3d-modelleerimine/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/3d-mallinnus/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/3d-modelesana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/3d-modelling/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/fi/3d-mallinnus/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/3d-modelling/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/3d-modelleerimine/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/3d-mallinnus/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/3d-modelesana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/3d-modelling/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/lv/3d-modelesana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/3d-modelling/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/3d-modelleerimine/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/3d-mallinnus/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/3d-modelesana/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/3d-modelling/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/games/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/mangud/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/pelit/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/speles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/games/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/et/mangud/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/games/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/mangud/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/pelit/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/speles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/games/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/fi/pelit/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/games/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/mangud/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/pelit/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/speles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/games/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://joonisekoda.ee/lv/speles/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://joonisekoda.ee/games/"/>
+    <xhtml:link rel="alternate" hreflang="et" href="https://joonisekoda.ee/et/mangud/"/>
+    <xhtml:link rel="alternate" hreflang="fi" href="https://joonisekoda.ee/fi/pelit/"/>
+    <xhtml:link rel="alternate" hreflang="lv" href="https://joonisekoda.ee/lv/speles/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://joonisekoda.ee/games/"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

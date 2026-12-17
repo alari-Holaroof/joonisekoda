@@ -738,6 +738,8 @@ footer{background:var(--ink);color:#fff;padding:56px 0 26px}
 .tk-silt{font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#566779;background:#eef2f5;padding:5px 9px;border-radius:7px}
 .tk h3{font-size:20px;line-height:1.15;color:var(--dark-text)}
 .tk p{font-size:14px;color:var(--dark-muted)}
+.tk-link{margin-top:auto;padding-top:4px;font-size:14px;font-weight:600;color:var(--acc)}
+.tk-link:hover{text-decoration:underline}
 @media (max-width:1000px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.tk-grid,.tk-grid-2{grid-template-columns:1fr}.tk-ala{margin-top:40px}}
 
@@ -1772,14 +1774,15 @@ footer{background:#1d1c1a;color:#ecebe6}
         <p>Interaktīvi — pircējam un montētājam.</p>
         <div class="teenus"><span class="teenus-ikoon">CONF</span><div><h4><a class="teenus-link" href="/lv/3d-konfigurators/">3D produktu konfigurators →</a></h4><p>Pircējs izveido produktu; pieprasījums pienāk ar kombināciju.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">AR</span><div><h4><a class="teenus-link" href="/lv/papildinata-realitate-ar/">Papildinātā realitāte (AR) →</a></h4><p>Produkts pilnā izmērā pircēja pagalmā vai istabā, bez lietotnes.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">UE</span><div><h4><a class="teenus-link" href="/lv/3d-izstazu-zale/">Unreal 3D izstāžu zāle →</a></h4><p>Paraugu laukums vai māju klāsts reāllaika 3D, straumēts uz pārlūku un tālruni.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">360</span><div><h4>3D produkta skatītājs</h4><p>Rotējams, tuvināms produkts produkta lapā — viena koda rinda.</p></div></div>
-        <div class="teenus"><span class="teenus-ikoon">GAME</span><div><h4>Apmācības spēle</h4><p>Montētājs virtuāli saliek produktu pirms īstā darba.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">GAME</span><div><h4><a class="teenus-link" href="/lv/speles/">Apmācību un pārdošanas spēles →</a></h4><p>Montētājs virtuāli saliek produktu pirms īstā darba.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">▶</span><div><h4>Produkta un montāžas animācija</h4><p>Pārdošanai, produkta lapai, instrukcijai un iekšējām apmācībām.</p></div></div>
       </div>
       <div class="teenus-grupp">
         <h3>Ražošana un montāža</h3>
         <p>Tehniskā dokumentācija no tā paša modeļa.</p>
-        <div class="teenus"><span class="teenus-ikoon">3D</span><div><h4>3D modelēšana</h4><p>Detalizēts konstrukcijas un savienojumu modelis — problēmas atklājas pirms griešanas.</p></div></div>
+        <div class="teenus"><span class="teenus-ikoon">3D</span><div><h4><a class="teenus-link" href="/lv/3d-modelesana/">3D modelēšana →</a></h4><p>Detalizēts konstrukcijas un savienojumu modelis — problēmas atklājas pirms griešanas.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">CUT</span><div><h4><a class="teenus-link" href="/lv/razosanas-rasejumi/">Ražošanas rasējumi un griešanas saraksti →</a></h4><p>Montāžas rasējumi, detaļu saraksts (BOM) un zāģēšanas saraksti.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">→</span><div><h4><a class="teenus-link" href="/lv/montazas-instrukcijas/">Montāžas instrukcijas →</a></h4><p>Soli pa solim: detaļas, pozīcijas, savienojumi un stiprinājumi; drošības zonas plāns.</p></div></div>
         <div class="teenus"><span class="teenus-ikoon">✓</span><div><h4>Dokumentācijas audits</h4><p>Esošo projektu pārbaude un saskaņošana vienā ražošanas loģikā.</p></div></div>
@@ -1933,52 +1936,10 @@ footer{background:#1d1c1a;color:#ecebe6}
       <article class="tk">
         <div class="tk-meedia">
           <picture>
-            <source type="image/webp" srcset="/pildid/toos/toos-showroom.webp">
-            <img src="/pildid/toos/toos-showroom.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Uz pārlūku straumēta 3D izstāžu zāle: izstāžu laukums no putna lidojuma un tā pati zāle tālrunī">
-          </picture>
-          <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">Unreal Engine · straume</span>
-          <h3>3D izstāžu zāle māju ražotājam</h3>
-          <p>Nekustamā īpašuma izstāžu zāle pārlūkā: pircējs pastaigājas pa izstāžu laukumu, izvēlas māju, ieskatās iekšā un pieprasa piedāvājumu. Unreal Engine renderē GPU serverī un straumē attēlu uz pārlūku — darbojas arī tālrunī, nekas nav jālejupielādē.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="/pildid/toos/toos-mobel.webp">
-            <img src="/pildid/toos/toos-mobel.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Mēbeļu konfigurators ar astoņām produktu sērijām: melns plaukts istabā, sērijas, izmēra un apdares izvēle">
-          </picture>
-          <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">Klienta projekts</span>
-          <h3>Mēbeļu konfigurators ar vairākām produktu sērijām</h3>
-          <p>Plauktu un uzglabāšanas mēbeļu ražotājs — astoņas produktu sērijas vienā konfiguratorā. Pircējs izvēlas sēriju, izmēru, durvis un apdari, uzreiz redz cenu, apskata mēbeli AR savā istabā un pievieno to e-veikala grozam.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="/pildid/toos/toos-moodulmaja.webp">
-            <img src="/pildid/toos/toos-moodulmaja.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Moduļu māja 3D skatītājā no augšas, jumts noņemts: telpas, mēbeles un apgaismojums">
-          </picture>
-          <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">3D skatītājs + AR</span>
-          <h3>Moduļu māja — griezuma skats</h3>
-          <p>Jumts tiek noņemts, un viss plānojums ir redzams no augšas: telpas, mēbeles un apgaismojums. Pircējs maina fasādes un jumta toni, pastaigājas iekšā un novieto māju AR savā zemesgabalā mērogā 1:1.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
             <source type="image/webp" srcset="/pildid/toos/toos-palkmaja.webp">
             <img src="/pildid/toos/toos-palkmaja.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfigurators izstrādē: guļbūves dārza mājas">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-palkmaja-960.mp4" data-src-telefon="video/toos/toos-palkmaja-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-palkmaja-960.mp4" data-src-telefon="/video/toos/toos-palkmaja-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
         </div>
         <div class="tk-sisu">
@@ -1993,7 +1954,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-palkmaja-plaan.webp">
             <img src="/pildid/toos/toos-palkmaja-plaan.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfigurators izstrādē: guļbūves dārza mājas">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-palkmaja-plaan-960.mp4" data-src-telefon="video/toos/toos-palkmaja-plaan-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-palkmaja-plaan-960.mp4" data-src-telefon="/video/toos/toos-palkmaja-plaan-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
         </div>
         <div class="tk-sisu">
@@ -2008,7 +1969,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-garderoob.webp">
             <img src="/pildid/toos/toos-garderoob.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfigurators izstrādē: skapji pēc mēra">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-garderoob-960.mp4" data-src-telefon="video/toos/toos-garderoob-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-garderoob-960.mp4" data-src-telefon="/video/toos/toos-garderoob-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
         </div>
         <div class="tk-sisu">
@@ -2023,7 +1984,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-kook.webp">
             <img src="/pildid/toos/toos-kook.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfigurators izstrādē: virtuves mēbeles">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-kook-960.mp4" data-src-telefon="video/toos/toos-kook-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-kook-960.mp4" data-src-telefon="/video/toos/toos-kook-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
         </div>
         <div class="tk-sisu">
@@ -2038,7 +1999,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-aed.webp">
             <img src="/pildid/toos/toos-aed.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Konfigurators izstrādē: žogi un vārti">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-aed-960.mp4" data-src-telefon="video/toos/toos-aed-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-aed-960.mp4" data-src-telefon="/video/toos/toos-aed-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
         </div>
         <div class="tk-sisu">
@@ -2053,7 +2014,7 @@ footer{background:#1d1c1a;color:#ecebe6}
             <source type="image/webp" srcset="/pildid/toos/toos-kalkulaator.webp">
             <img src="/pildid/toos/toos-kalkulaator.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Kalkulators izstrādē: būvmateriāli">
           </picture>
-          <video class="tk-video" data-src="/video/toos/toos-kalkulaator-960.mp4" data-src-telefon="video/toos/toos-kalkulaator-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
+          <video class="tk-video" data-src="/video/toos/toos-kalkulaator-960.mp4" data-src-telefon="/video/toos/toos-kalkulaator-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
           <span class="tk-olek"><i></i><span>Privāts priekšskatījums</span></span>
         </div>
         <div class="tk-sisu">
@@ -2063,13 +2024,26 @@ footer{background:#1d1c1a;color:#ecebe6}
         </div>
       </article>
     </div>
-    <div class="tk-ala" id="modelleerimine">
-      <div class="eyebrow">3D modelēšana</div>
-      <h3 class="tk-ala-pealkiri">Modeļi, kas iztur arī tuvu skatienu.</h3>
-      <p class="tk-ala-tekst">Produktu modeļi tīmeklim un AR — gludi izliekumi, īsti materiāli un pietiekami viegli tālrunim.</p>
+    <div class="tk-ala" id="veel">
+      <div class="eyebrow">Ne tikai konfiguratori</div>
+      <h3 class="tk-ala-pealkiri">Izstāžu zāles, modeļi un spēles.</h3>
     </div>
-    <div class="tk-grid tk-grid-2">
-      <article class="tk">
+    <div class="tk-grid">
+      <article class="tk" id="showroom">
+        <div class="tk-meedia">
+          <picture>
+            <source type="image/webp" srcset="/pildid/toos/toos-showroom.webp">
+            <img src="/pildid/toos/toos-showroom.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Uz pārlūku straumēta 3D izstāžu zāle: izstāžu laukums no putna lidojuma un tā pati zāle tālrunī">
+          </picture>
+        </div>
+        <div class="tk-sisu">
+          <span class="tk-silt">Unreal Engine · straume</span>
+          <h3>Unreal 3D izstāžu zāle</h3>
+          <p>Reāllaika izstāžu zāle pārlūkā un tālrunī: pircējs staigā pa paraugu laukumu, salīdzina mājas un pieprasa piedāvājumu.</p>
+          <a class="tk-link" href="/lv/3d-izstazu-zale/">Lasīt vairāk →</a>
+        </div>
+      </article>
+      <article class="tk" id="modelleerimine">
         <div class="tk-meedia">
           <picture>
             <source type="image/webp" srcset="/pildid/modelleerimine/tynn.webp">
@@ -2078,59 +2052,24 @@ footer{background:#1d1c1a;color:#ecebe6}
         </div>
         <div class="tk-sisu">
           <span class="tk-silt">3D modelis</span>
-          <h3>Kubla akrila ieliktnis</h3>
-          <p>Pārbūvēts no rūpnīcas vienkāršota faila: katrs izliekums pārrēķināts, lai spīdums plūstu gludi un šķautnes nebūtu redzamas. Sēdeklis, pakāpieni un visas 18 sprauslas savās vietās — pārlūkā ap 2 MB.</p>
+          <h3>3D modelēšana</h3>
+          <p>Tīmeklim gatavi modeļi no fotogrāfijām, rasējumiem, CAD vai skenējumiem — konfiguratoriem, AR, 360° skatiem un renderiem.</p>
+          <a class="tk-link" href="/lv/3d-modelesana/">Lasīt vairāk →</a>
         </div>
       </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="/pildid/modelleerimine/diivan.webp">
-            <img src="/pildid/modelleerimine/diivan.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Moduļu dīvāna moduļa 3D modelis bouclé audumā, griežas 360°">
-          </picture>
-          <video class="tk-video" data-src="/video/modelleerimine/diivan-960.mp4" data-src-telefon="video/modelleerimine/diivan-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">3D modelis</span>
-          <h3>Moduļu dīvāna modulis</h3>
-          <p>Mīkstas, noapaļotas formas, bouclé audums, šuves un koka kājas — modelēts pēc izstāžu zāles fotogrāfijām; no tā tapa 360° skats un reāllaika 3D modelis.</p>
-        </div>
-      </article>
-    </div>
-    <div class="tk-ala" id="mangud">
-      <div class="eyebrow">Spēles</div>
-      <h3 class="tk-ala-pealkiri">Mūsu pašu spēles Unreal Engine.</h3>
-      <p class="tk-ala-tekst">Tas pats dzinējs un reāllaika 3D, ko izmantojam izstāžu zālēs un apmācību spēlēs.</p>
-    </div>
-    <div class="tk-grid tk-grid-2">
-      <article class="tk">
+      <article class="tk" id="mangud">
         <div class="tk-meedia">
           <picture>
             <source type="image/webp" srcset="/pildid/mangud/roobas.webp">
             <img src="/pildid/mangud/roobas.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Bezceļa braukšanas spēle ROOBAS Unreal Engine">
           </picture>
-          <video class="tk-video" data-src="/video/mangud/roobas-960.mp4" data-src-telefon="video/mangud/roobas-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
-          <span class="tk-olek"><i></i><span>Izstrādē</span></span>
+          <video class="tk-video" data-src="/video/mangud/roobas-960.mp4" data-src-telefon="/video/mangud/roobas-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
         </div>
         <div class="tk-sisu">
-          <span class="tk-silt">Pašu spēle</span>
-          <h3>ROOBAS — braukšana bezceļā</h3>
-          <p>Braukšana bezceļā Igaunijas ainavās: dubļi, ūdens, karjers un meža takas, ducis mašīnu un mūsu pašu braukšanas fizika.</p>
-        </div>
-      </article>
-      <article class="tk">
-        <div class="tk-meedia">
-          <picture>
-            <source type="image/webp" srcset="/pildid/mangud/sild.webp">
-            <img src="/pildid/mangud/sild.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Tiltu būvēšanas spēle: furgons brauc pāri kopņu tiltam, kura stieņi iekrāsoti pēc sprieguma">
-          </picture>
-          <video class="tk-video" data-src="/video/mangud/sild-960.mp4" data-src-telefon="video/mangud/sild-640.mp4" muted="" loop="" playsinline="" autoplay="" preload="none"></video>
-          <span class="tk-olek"><i></i><span>Izstrādē</span></span>
-        </div>
-        <div class="tk-sisu">
-          <span class="tk-silt">Pašu spēle</span>
-          <h3>Sild — tiltu būvēšanas spēle</h3>
-          <p>Uzbūvē kopņu tiltu pāri Igaunijas upei, izvēlies transportlīdzekli un brauc pāri pats. Tilts zem slodzes izliecas, stieņi maina krāsu atbilstoši spriegumam un pārslodzē lūzt.</p>
+          <span class="tk-silt">Unreal Engine · tīmeklis</span>
+          <h3>Spēles</h3>
+          <p>Apmācību un pārdošanas spēles uzņēmumiem, kā arī mūsu pašu spēles ROOBAS un Sild.</p>
+          <a class="tk-link" href="/lv/speles/">Lasīt vairāk →</a>
         </div>
       </article>
     </div>
@@ -2319,6 +2258,9 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a href="/lv/papildinata-realitate-ar/">Papildinātā realitāte (AR)</a>
         <a href="/lv/razosanas-rasejumi/">Ražošanas rasējumi</a>
         <a href="/lv/montazas-instrukcijas/">Montāžas instrukcijas</a>
+        <a href="/lv/3d-izstazu-zale/">Unreal 3D izstāžu zāle</a>
+        <a href="/lv/3d-modelesana/">3D modelēšana</a>
+        <a href="/lv/speles/">Spēles un apmācību spēles</a>
       </div>
       <div class="footer-col">
         <h4>Kontakti</h4>
