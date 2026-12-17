@@ -800,6 +800,38 @@ footer{background:#1d1c1a;color:#ecebe6}
 .reel-kate{background:linear-gradient(90deg,rgba(29,28,26,.82) 0%,rgba(29,28,26,.5) 34%,rgba(29,28,26,0) 62%)}
 /* phone: 4 language buttons + logo need the header width; the hero's primary button is on the first screen */
 @media(max-width:560px){.header-cta{display:none}}
+
+/* päise menüü + teenuste rippmenüü + telefoni menüü (17.12.2026) */
+nav .rip{position:relative}
+.rip-nupp{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;font:inherit;font-size:14px;font-weight:600;color:#4a4740;cursor:pointer;transition:.2s}
+.rip-nupp:hover,.rip.auki .rip-nupp{color:var(--text)}
+.rip-nupp i{width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.rip.auki .rip-nupp i{transform:translateY(1px) rotate(-135deg)}
+nav .rip-sisu{display:none;position:absolute;top:calc(100% + 14px);left:-18px;min-width:260px;flex-direction:column;gap:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 18px 40px rgba(29,28,26,.12);z-index:120}
+nav .rip-sisu:before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.rip.auki .rip-sisu{display:flex}
+@media(hover:hover) and (min-width:1021px){.rip:hover .rip-sisu{display:flex}}
+nav .rip-sisu a{display:block;padding:9px 12px;border-radius:8px;white-space:nowrap}
+nav .rip-sisu a:hover,nav .rip-sisu a:focus-visible{background:var(--bg2);color:var(--text)}
+nav .rip-koik{border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+nav a:focus-visible,.rip-nupp:focus-visible,.menuu-nupp:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
+.menuu-nupp{display:none;flex:0 0 auto;width:40px;height:40px;border:1px solid var(--line);border-radius:9px;background:var(--card);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0}
+.menuu-nupp i{display:block;width:18px;height:2px;border-radius:2px;background:var(--text);transition:.2s}
+header.menuu-auki .menuu-nupp i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+header.menuu-auki .menuu-nupp i:nth-child(2){opacity:0}
+header.menuu-auki .menuu-nupp i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:1020px){
+  .menuu-nupp{display:flex}
+  header.menuu-auki{background:var(--bg);border-bottom:1px solid var(--line)}
+  header.menuu-auki nav{display:block;position:absolute;top:72px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(29,28,26,.08);max-height:calc(100vh - 72px);overflow-y:auto;padding:8px 16px 18px}
+  header.menuu-auki nav > ul{flex-direction:column;gap:0;width:min(100%,640px);margin:0 auto}
+  header.menuu-auki nav > ul > li > a,header.menuu-auki .rip-nupp{display:flex;width:100%;padding:13px 4px;font-size:16px;border-bottom:1px solid var(--line)}
+  header.menuu-auki .rip-nupp{justify-content:space-between}
+  header.menuu-auki nav .rip-sisu{position:static;box-shadow:none;border:0;background:none;min-width:0;padding:4px 0 8px 12px}
+  header.menuu-auki nav .rip-sisu:before{display:none}
+  header.menuu-auki nav .rip-sisu a{white-space:normal;font-size:15px}
+}
+@media(max-width:380px){.menuu-nupp{width:36px;height:36px}}
 /* long Finnish/Latvian/Estonian compounds in the stat boxes must not push the page wider */
 .stats{grid-template-columns:repeat(4,minmax(0,1fr))}
 .stat span{overflow-wrap:break-word;hyphens:auto}
@@ -871,7 +903,8 @@ footer{background:#1d1c1a;color:#ecebe6}
 <header id="header">
   <div class="container header-inner">
     <a class="logo" href="/lv/"><span class="logo-mark"></span><span class="logo-tekst">Joonisekoda</span></a>
-    <nav><ul><li><a href="/lv/#demod">Demo versijas</a></li><li><a href="/lv/3d-konfigurators/">Konfigurators un AR</a></li><li><a href="/lv/#teenused">Pakalpojumi</a></li><li><a href="/lv/#tehtud">Darbi</a></li><li><a href="/lv/#kkk">BUJ</a></li></ul></nav>
+    <nav id="paamenuu" aria-label="Galvenā izvēlne"><ul><li><a href="/lv/#demod">Demo versijas</a></li><li><a href="/lv/3d-konfigurators/">Konfigurators un AR</a></li><li class="rip"><button type="button" class="rip-nupp" aria-expanded="false" aria-controls="rip-teenused"><span>Pakalpojumi</span><i aria-hidden="true"></i></button>
+      <ul class="rip-sisu" id="rip-teenused"><li><a href="/lv/3d-konfigurators/" aria-current="page">3D produktu konfigurators</a></li><li><a href="/lv/papildinata-realitate-ar/">Papildinātā realitāte (AR)</a></li><li><a href="/lv/3d-izstazu-zale/">Unreal 3D izstāžu zāle</a></li><li><a href="/lv/3d-modelesana/">3D modelēšana</a></li><li><a href="/lv/speles/">Spēles un apmācību spēles</a></li><li><a href="/lv/razosanas-rasejumi/">Ražošanas rasējumi un griešanas saraksti</a></li><li><a href="/lv/montazas-instrukcijas/">Montāžas instrukcijas</a></li><li class="rip-koik"><a href="/lv/#teenused">Visi pakalpojumi →</a></li></ul></li><li><a href="/lv/#tehtud">Darbi</a></li><li><a href="/lv/#kkk">BUJ</a></li></ul></nav>
     <div class="header-right">
       <div class="lang" role="group" aria-label="Language / Keel">
         <a class="lang-nupp" href="/3d-configurator/" hreflang="en" lang="en">EN</a>
@@ -880,6 +913,7 @@ footer{background:#1d1c1a;color:#ecebe6}
         <a class="lang-nupp is-akt" href="/lv/3d-konfigurators/" hreflang="lv" lang="lv" aria-current="true">LV</a>
       </div>
       <a class="header-cta" href="/lv/#kontakt">Sazināties →</a>
+      <button type="button" class="menuu-nupp" aria-expanded="false" aria-controls="paamenuu" aria-label="Izvēlne"><i></i><i></i><i></i></button>
     </div>
   </div>
 </header>
@@ -1036,6 +1070,25 @@ footer{background:#1d1c1a;color:#ecebe6}
 <script>
   var h = document.getElementById('header');
   addEventListener('scroll', function(){ h.classList.toggle('scrolled', scrollY > 20); }, { passive: true });
+(function(){ /* päise menüü: teenuste rippmenüü + telefoni menüü (17.12.2026) */
+  var h = document.getElementById('header'); if (!h) return;
+  var mb = h.querySelector('.menuu-nupp'), rip = h.querySelector('.rip'), rb = rip && rip.querySelector('.rip-nupp');
+  function ripKinni(){ if (rip) { rip.classList.remove('auki'); rb.setAttribute('aria-expanded', 'false'); } }
+  function menuuKinni(){ if (mb) { h.classList.remove('menuu-auki'); mb.setAttribute('aria-expanded', 'false'); } }
+  if (rb) {
+    rb.addEventListener('click', function(){ var a = !rip.classList.contains('auki'); rip.classList.toggle('auki', a); rb.setAttribute('aria-expanded', String(a)); });
+    rip.addEventListener('focusout', function(e){ if (!h.classList.contains('menuu-auki') && !rip.contains(e.relatedTarget)) ripKinni(); });
+    document.addEventListener('click', function(e){ if (!rip.contains(e.target) && !h.classList.contains('menuu-auki')) ripKinni(); });
+  }
+  if (mb) mb.addEventListener('click', function(){ var a = !h.classList.contains('menuu-auki'); h.classList.toggle('menuu-auki', a); mb.setAttribute('aria-expanded', String(a)); });
+  h.querySelectorAll('nav a').forEach(function(a){ a.addEventListener('click', function(){ ripKinni(); menuuKinni(); }); });
+  document.addEventListener('keydown', function(e){
+    if (e.key !== 'Escape') return;
+    if (rip && rip.classList.contains('auki')) { ripKinni(); rb.focus(); }
+    else if (h.classList.contains('menuu-auki')) { menuuKinni(); mb.focus(); }
+  });
+  addEventListener('resize', function(){ if (innerWidth > 1020) menuuKinni(); }, { passive: true });
+})();
   (function(){
     if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
